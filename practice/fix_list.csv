@@ -1,0 +1,1106 @@
+owner,record,name,firm,open_pipeline_usd,problem
+,A09374,James Kessler,Tidewater Partners,1306000,owner is missing
+,A03621,Rebecca Crane,Northwind Advisory,751000,owner is missing
+,A08242,Rebecca Haddad,Bluewater Advisory,746000,owner is missing
+,A03463,Elizabeth Chen,Redstone Advisory,733000,owner is missing
+,A01250,Nicholas Dunmore-Reyes,Orchard Street Wealth,536000,owner is missing
+,A08903,Michael Ives-Mensah,Eastgate Private Wealth,496000,owner is missing
+,A08846,Daniel Larsen,Fairmount Advisors,395000,owner is missing
+,A03437,Anthony Castillo,Alder Ridge Wealth,359000,owner is missing
+,A05625,James Castillo,Kingsbridge Wealth,334000,owner is missing
+,A06477,Elizabeth Dunmore,Alder Ridge Wealth,267000,owner is missing
+,A05947,Benjamin Crane,Kingsbridge Wealth,257000,owner is missing
+,A06415,Daniel Oakes,Orchard Street Wealth,210000,owner is missing
+,A06337,Matthew Wexler,Cedar Point Capital,204000,owner is missing
+,A07756,Daniel Weber-Chen,Northwind Advisory,189000,owner is missing
+,A01851,Samantha Dunmore-Santos,Dovetail Partners,173000,owner is missing
+,A02337,Leila Yarrow,Bluewater Advisory,162000,owner is missing
+,A01257,Anthony Mercer-Dimitrov,Tidewater Partners,133000,owner is missing
+,A01995,Marco Farouk,Northwind Advisory,130000,owner is missing
+,A06259,Rebecca Moreau,Juniper Lane Advisors,98000,owner is missing
+,A03759,Samantha Barlow,Orchard Street Wealth,71000,owner is missing
+,A02138,Diego Eriksen,Alder Ridge Wealth,66000,owner is missing
+,A01787,Samantha Upton,Dovetail Partners,38000,owner is missing
+,A03754,Marco Vance-Ivanov,Alder Ridge Wealth,0,owner is missing
+,A04132,Alexander Barlow-Tanaka,Northwind Advisory,0,owner is missing
+,A04479,Olga Ivanov,Alder Ridge Wealth,0,owner is missing
+,A05182,Robert Dimitrov,Silverlake Wealth,0,owner is missing
+,A05329,Kenji Dimitrov,Tidewater Partners,0,owner is missing
+,A05640,Wei Ives,Dovetail Partners,0,owner is missing
+,A05739,Marco Tanaka,Juniper Lane Advisors,0,owner is missing
+,A08046,Diego Mercer,Highfield Capital,0,owner is missing
+,A08349,Nadia Lorne,Tidewater Partners,0,owner is missing
+,A08401,James Chen,Highfield Capital,0,owner is missing
+-,A07893,Anthony Jarrett,Northwind Advisory,0,owner is missing
+A. Bell,A00273,William Garrow-Garcia,Dovetail Partners,1740000,closes before it was created
+A. Bell,A08131,Rebecca Vance-Farouk,Fairmount Advisors,1478000,email is missing
+A. Bell,A01962,Ingrid Crane,Silverlake Wealth,1323000,open deal past its close date
+A. Bell,A06464,Ingrid Oakes,Pinecrest Financial,1250000,stage is not on the list
+A. Bell,A06301,Katherine Ellery,Kingsbridge Wealth,924000,stage is not on the list
+A. Bell,A05941,Priya Zeller,Eastgate Private Wealth,843000,stage is not on the list
+A. Bell,A07916,Jen Eriksen,Kingsbridge Wealth,805000,same person as A02066
+A. Bell,A07856,Marco Doyle,Eastgate Private Wealth,786000,email is missing
+A. Bell,A00149,Joseph Vance-Farouk,Juniper Lane Advisors,771000,pipeline is negative
+A. Bell,A09551,Anthony Larsen-Dimitrov,Meridian Oak Partners,748000,state and zip code disagree
+A. Bell,A00884,Olga Mensah,Silverlake Wealth,735000,phone is missing
+A. Bell,A08656,Elizabeth Brandt-Patel,Quarry Hill Capital,662000,phone is missing
+A. Bell,A02207,Elizabeth Rourke-Mensah,Redstone Advisory,639000,open deal past its close date
+A. Bell,A00906,Alexander Castillo,Juniper LaneA dvisors,606000,firm name is misspelled
+A. Bell,A00834,Joseph Castillo,Juniper Lane Advisors,516000,close_date is missing
+A. Bell,A07244,Kwame Mensah,Orchard Street Wealth,504000,email is not a real address
+A. Bell,A07053,Robert Ivanov-Haddad,Bluewater Advisory,489000,same person as A03889
+A. Bell,A09021,Deborah Quill,Northwind Advisory,459000,open deal with no activity in 6 months
+A. Bell,A05591,Christopher Khan-Mensah,Bluewater Advisory,436000,state code does not exist
+A. Bell,A05061,Joseph Chen-Mensah,Eastgate Private Wealth,433000,zip is missing
+A. Bell,A02236,Ben Adeyemi-Okafor,Kingsbridge Wealth,419000,same person as A01907
+A. Bell,A05068,Jennifer Vance,Granite Harbor Wealth,417000,email belongs to another firm
+A. Bell,A01766,Deborah Khan,Tidewater Partners,416000,pipeline is negative
+A. Bell,A09849,Margaret Zeller-Okafor,Redstone Advisory,413000,state and zip code disagree
+A. Bell,A07390,Andrew Corwin,Pinecrest Financial,412000,close_date is missing
+A. Bell,A07355,Diego Farouk,Dovetail Partners,406000,same person as A06842
+A. Bell,A01771,Katherine Zeller,Quarry Hill Capital,404000,open deal with no activity in 6 months
+A. Bell,A03259,Rebecca Ashby,Cedar Point Capital,388000,same person as A02393
+A. Bell,A07528,Rosa Holt,Silverlake Wealth,385000,open deal with no activity in 6 months
+A. Bell,A02152,Rosa Jarrett,Ironwood Financial,380000,same person as A02062
+A. Bell,A02741,Andrew Ashby-Okafor,Northwind Advisory,369000,open deal with no activity in 6 months; open deal past its close date
+A. Bell,A03108,Rebecca Okafor,Alder Ridge Wealth,367000,stage is not on the list
+A. Bell,A06372,Patricia Jarrett-Rossi,Quarry Hill Capital,356000,"assets look off by a factor of 1,000"
+A. Bell,A00619,Tariq Ashby,Redstone Advisory,353000,email is missing
+A. Bell,A02365,Omar Holt,Silverlake Wealth,349000,phone is missing
+A. Bell,A05532,Wei Mensah,Kingsbridge Wealth,347000,phone is missing
+A. Bell,A03493,Thomas Adeyemi,Eastgate Private Wealth,346000,open deal past its close date
+A. Bell,A04517,Jennifer Ivanov,Ironwood Financial,325000,zip is missing
+A. Bell,A08047,Samantha Reyes-Larsen,Tidewater Partners,320000,same person as A06954
+A. Bell,A06593,Rosa Patel-Nguyen,Eastgate Private Wealth,313000,open deal past its close date
+A. Bell,A03908,Christopher Barlow,Eastgate Private Wealth,310000,open deal with no activity in 6 months
+A. Bell,A06472,Kenji Park-Dimitrov,Fairmount Advisors,282000,open deal with no activity in 6 months
+A. Bell,A09067,Joseph Holt,Eastgate Private Wealth,278000,same person as A08410
+A. Bell,A07492,Omar Novak,Dovetail Partners,263000,close date is not a date
+A. Bell,A06843,Diego Tanaka,Silverlake Wealth,260000,same person as A02466
+A. Bell,A05515,Daniel Garcia-Okafor,Fairmount Advisors,256000,email is not a real address
+A. Bell,A00726,Matthew Dimitrov-Silva,Pinecrest Financial,253000,email belongs to another firm
+A. Bell,A04082,Alexander Silva-Nguyen,Cedar Point Capital,252000,"assets look off by a factor of 1,000"
+A. Bell,A07243,Matthew Fenwick-Haddad,Redstone Advisory,248000,open deal with no activity in 6 months
+A. Bell,A06533,Kwame Zeller,Quarry Hill Capital,246000,zip is missing
+A. Bell,A06609,Margaret Ivanov-Silva,Orchard Street Wealth,242000,open deal past its close date
+A. Bell,A01859,Patricia Fenwick,Bluewater Advisory,227000,state and zip code disagree
+A. Bell,A07389,Nicholas,Alder Ridge Wealth,224000,last name is missing
+A. Bell,A05589,Benjamin Ellery,Kingsbridge Wealth,223000,open deal with no activity in 6 months
+A. Bell,A04748,Fatima Rourke,Dvoetail Partners,221000,firm name is misspelled
+A. Bell,A03468,Nadia Jarrett,Dovetail Partners,217000,open deal with no activity in 6 months
+A. Bell,A08942,Daniel Reyes,Redstone Advisory,204000,state code does not exist
+A. Bell,A01093,Victoria Kessler,Meridian Oak Partners,202000,email belongs to another firm
+A. Bell,A09527,Michael Doyle,Eastgate Private Wealth,202000,same person as A04974
+A. Bell,A01870,Anthony Mensah,Meridian Oak Partners,201000,open deal with no activity in 6 months
+A. Bell,A08710,Kenji Moreau-Adeyemi,Silverlake Wealth,200000,same person as A00185
+A. Bell,A08508,Christopher Holt,Meridian Oak Partners,185000,open deal with no activity in 6 months
+A. Bell,A00494,Samantha Weber-Mensah,Quarry Hill Capital,182000,close_date is missing
+A. Bell,A06001,Marco Patel,Ironwood Financial,178000,open deal past its close date
+A. Bell,A05164,Aisha Novak-Okafor,Silverlake Wealth,177000,zip is missing
+A. Bell,A09122,Rosa Zeller,Redstone Advisory,177000,"assets look off by a factor of 1,000"
+A. Bell,A07431,Nadia Corwin,Cedar Point Capital,165000,phone number is not 10 valid digits
+A. Bell,A06847,Tariq Barlow,Orchard Street Wealth,161000,email is missing
+A. Bell,A09826,Samantha Ivanov,Granite Harbor Wealth,158000,same person as A02526
+A. Bell,A09639,Marco Rossi-Novak,Orchard Street Wealth,155000,email is missing
+A. Bell,A01797,Daniel,Dovetail Partners,151000,last name is missing
+A. Bell,A07425,Rosa Lorne,Redstone Advisory,150000,phone number is not 10 valid digits
+A. Bell,A02229,Benjamin Drummond,Bluewater Advisory,149000,open deal past its close date
+A. Bell,A05979,Deborah Weber,Meridian Oak Partners,149000,state code does not exist
+A. Bell,A05363,Diego Khan,Kingsbridge Wealth,147000,same person as A01422
+A. Bell,A05694,Anthony Kessler,Silverlake Wealth,144000,close date is not a date
+A. Bell,A00829,Carlos Rossi,Redstone Advisory,142000,open deal past its close date
+A. Bell,A05463,Samantha Haddad-Eriksen,Larkspur Capital,141000,"assets look off by a factor of 1,000"
+A. Bell,A01233,Rosa,Dovetail Partners,136000,last name is missing
+A. Bell,A03612,Carlos Khan-Dimitrov,Meridian Oak Partners,135000,pipeline is negative
+A. Bell,A07503,Carlos Barlow,Larkspur Capital,134000,open deal with no activity in 6 months
+A. Bell,A00127,Fatima Adeyemi-Castillo,Eastgate Private Walth,127000,firm name is misspelled
+A. Bell,A00123,Joseph Weber,Larkspur Capital,122000,state code does not exist
+A. Bell,A09171,Benjamin Selby-Silva,Redstone Advisory,116000,open deal with no activity in 6 months
+A. Bell,A00002,Deborah Wexler,Quarry Hill Capital,115000,"assets look off by a factor of 1,000"
+A. Bell,A08000,Fatima Eriksen,Eastgate Private Wealth,114000,phone number is not 10 valid digits
+A. Bell,A04061,Anthony Norcross,Ironwood Financial,113000,email belongs to another firm; same person as A00825
+A. Bell,A04787,Nicholas Nguyen,Pinecrest Financial,103000,same person as A02623
+A. Bell,A07823,Joseph Jarrett,Pinecrest Financial,99000,zip is missing
+A. Bell,A06732,Nicholas Oakes-Novak,Redstone Advisory,96000,open deal with no activity in 6 months; open deal past its close date
+A. Bell,A02133,Marco Jarrett,Eastgate Private Wealth,93000,open deal with no activity in 6 months
+A. Bell,A09836,Samantha Cehn-Moreau,Orchard Street Wealth,90000,same person as A01552
+A. Bell,A08722,Alexander Prescott,Dovetail Partners,81000,email belongs to another firm
+A. Bell,A07530,Priya Mercer-Ivanov,Orchard Street Wealth,80000,state and zip code disagree
+A. Bell,A04473,Marco Adeyemi,Granite Harbor Wealth,76000,"assets look off by a factor of 1,000"
+A. Bell,A04721,Olga Upton-Rossi,Highfield Capital,73000,phone number is not 10 valid digits
+A. Bell,A06209,Olga Farouk-Moreau,Fairmount Advisors,68000,phone number is not 10 valid digits
+A. Bell,A01492,Andrew Maddox,Quarry Hill Capital,67000,closes before it was created
+A. Bell,A01926,Daniel Jarrett-Park,Tidewater Partners,67000,phone is missing
+A. Bell,A06828,Anthony Tanaka,Tidewater Partners,66000,close_date is missing
+A. Bell,A09846,Carlos Crane,Juniper Lane Advisors,64000,same person as A09711
+A. Bell,A06539,Kwame Larsen,Dovetail Partners,63000,state code does not exist
+A. Bell,A01248,Nadia Rourke-Patel,Larkspur Capital,56000,"assets look off by a factor of 1,000"
+A. Bell,A09807,Susan Okafor-Okafor,Highfield Capital,54000,open deal with no activity in 6 months
+A. Bell,A08024,Rosa Eriksen,Larkspur Capital,53000,same person as A02683
+A. Bell,A04316,Tariq Fenwick,Cedar Point Capital,48000,open deal with no activity in 6 months
+A. Bell,A08999,Carlos Mercer,Meriidian Oak Partners,42000,firm name is misspelled
+A. Bell,A09542,Fatima Adeyemi,Orchard Street Wealth,41000,stage is not on the list
+A. Bell,A07172,Anthony Farouk,Northwind Advisory,40000,open deal with no activity in 6 months
+A. Bell,A01344,William Zeller-Park,Alder Ridge Wealth,38000,zip is missing
+A. Bell,A03214,Deborah Garcia,Kingsbridge Wealth,34000,email belongs to another firm
+A. Bell,A02248,Kwame Zeller,Northwind Advisory,32000,phone number is not 10 valid digits
+A. Bell,A00317,Robert Garrow-Mensah,Kingsbridge Wealth,0,state and zip code disagree
+A. Bell,A00336,Marco Ivanov-Park,Pinecrest Financial,0,phone is missing
+A. Bell,A00531,Rebecca Adeyemi,Juniper Lane Advisors,0,closes before it was created
+A. Bell,A00694,Michael Lorne,Fairmount Advisors,0,pipeline is negative
+A. Bell,A00875,Marco Barlow,Juniper Lane Advisors,0,email is not a real address
+A. Bell,A00885,Fatima Santos,Juniper Lane Advisors,0,pipeline is negative
+A. Bell,A01095,Jennifer Ellery,Meridian Oak Partners,0,"assets look off by a factor of 1,000"
+A. Bell,A01366,Elizabeth Ashby,Kingsbridge Wealth,0,state and zip code disagree
+A. Bell,A01694,Kenji Zeller-Farouk,Quarry Hill Capital,0,phone is missing
+A. Bell,A02076,Thomas Eriksen-Castillo,Silverlake Wealth,0,close_date is missing
+A. Bell,A02361,Matthew Maddox,Meridian Oak Partners,0,email is missing
+A. Bell,A02860,Elizabeth Haddad,Fairmount Advisors,0,email is missing
+A. Bell,A04453,Christopher Thorne,Granite Harbor Waelth,0,firm name is misspelled
+A. Bell,A04578,Robert Garrow,Larkspur Capital,0,phone number is not 10 valid digits
+A. Bell,A05081,Deborah Weber,Alder Ridge Wealth,0,"assets look off by a factor of 1,000"
+A. Bell,A05195,Benjamin Lorne-Nguyen,Larkspur Capital,0,phone is missing
+A. Bell,A05752,Thomas Ashby-Patel,Highfield Capital,0,email is missing
+A. Bell,A06406,Kwame Nguyen,Orchard Street Wealth,0,close date is not a date
+A. Bell,A07267,Patricia Garcia,Pinecrest Financial,0,"assets look off by a factor of 1,000"
+A. Bell,A07603,Aisha Doyle-Garcia,Cedar Point Capital,0,state code does not exist
+A. Bell,A07656,Victoria Crane,Tidewater Partners,0,email is not a real address
+A. Bell,A09844,Rebecca Quill,Bluewater Advisory,0,close date is not a date
+A. Bell,A05197,Tariq Okafor,Ironwood Financial,0,same person as A00012
+A. Bell,A05320,Susan Drummond,Bluewater Advisory,0,same person as A00360
+A. Bell,A02989,William Khan-Okaffor,Pinecrest Financial,0,same person as A00374
+A. Bell,A04351,Andrew Weber,Ironwood Financial,0,same person as A01260
+A. Bell,A09975,Alex Doyle,Redstone Advisory,0,same person as A03578
+A. Bell,A08462,Nadia Dunmore,Northwind Advisory,0,same person as A02430
+A. Bell,A08779,Robert Doyle-Chen,Fairmount Advisors,0,same person as A03077
+A. Bell,A09867,Vicky Santos,Juniper Lane Advisors,0,same person as A03213
+C. Dorsey,A01565,Benjamin Oakes-Dimitrov,Alder Ridge Wealth,1207000,open deal with no activity in 6 months
+C. Dorsey,A02586,Samantha Farouk,Redstone Advisory,1118000,close date is not a date
+C. Dorsey,A04569,Daniel Kessler,Meridian Oak Partners,952000,open deal past its close date
+C. Dorsey,A03176,Christopher Rossi,Ironwood Financial,837000,state and zip code disagree
+C. Dorsey,A08769,Matthew Adeyemi,Dovetail Partners,776000,same person as A08050
+C. Dorsey,A04755,Nicholas Adeyemi,Tidewater Partners,642000,close_date is missing
+C. Dorsey,A00542,Andrew Castillo,Orchard Street Wealth,606000,stage is not on the list
+C. Dorsey,A08691,Daniel Maddox-Dimitrov,Highfield Capital,568000,closes before it was created
+C. Dorsey,A02681,Aisha Brandt-Farouk,Highfield Captial,536000,firm name is misspelled
+C. Dorsey,A06023,Jennifer Barlow,Alder Ridge Wealth,511000,close date is not a date
+C. Dorsey,A01544,Olga Patel-Castillo,Silverlake Wealth,493000,same person as A01291
+C. Dorsey,A05373,Susan Norcross-Novak,Eastgate Private Wealth,442000,same person as A02006
+C. Dorsey,A02807,Andrew Eriksen,Granite Harbor Wealth,430000,same person as A00289
+C. Dorsey,A09596,Thomas Yarrow,Northwind Advisory,418000,zip is missing
+C. Dorsey,A04467,Christopher Rossi,Quarry Hill Capital,415000,open deal with no activity in 6 months
+C. Dorsey,A06381,Carlos Thorne,Juniper Lane Advisors,379000,email is not a real address
+C. Dorsey,A03021,Nicholas Castillo-Farouk,Tidewater Partners,377000,email belongs to another firm
+C. Dorsey,A01180,Jennifer Prescott,Redstone Advisory,352000,close date is not a date
+C. Dorsey,A01903,Leila Adeyemi,Redstone Advisory,352000,email is not a real address
+C. Dorsey,A01103,Christopher Novak-Santos,Meridian Oak Partners,350000,open deal with no activity in 6 months
+C. Dorsey,A03682,Victoria Novak-Brandt,Eastgate Private Wealth,329000,open deal with no activity in 6 months
+C. Dorsey,A05465,Fatima Dimitrov,Pinecrest Financial,328000,close_date is missing
+C. Dorsey,A01212,Thomas Dunmore,Cedar Point Capital,325000,phone number is not 10 valid digits
+C. Dorsey,A08663,James Castillo,Pinecrest Financial,311000,email belongs to another firm; same person as A05625
+C. Dorsey,A06907,Anthony Doyle,Kingsbridge Wealth,293000,close_date is missing
+C. Dorsey,A00387,Michael Drummond-Santos,Kingsbridge Wealth,290000,closes before it was created
+C. Dorsey,A02872,Victoria Eriksen,Pinecrest Financial,290000,email belongs to another firm
+C. Dorsey,A04671,Daniel Patel,Eastgate Private Wealth,286000,same person as A03270
+C. Dorsey,A05854,Rosa,Silverlake Wealth,280000,last name is missing
+C. Dorsey,A07179,Carlos Adeyemi,Pinecrest Financial,280000,email belongs to another firm
+C. Dorsey,A02470,Olga Adeyemi,Kingsbridge Wealth,263000,phone number is not 10 valid digits
+C. Dorsey,A06711,Kwame Oakes-Rossi,Quarry Hill Capital,260000,pipeline is negative
+C. Dorsey,A06462,Joseph Mercer,Highfield Capital,246000,close date is not a date
+C. Dorsey,A05727,William Dimitrov,Tidewater Partners,233000,state code does not exist
+C. Dorsey,A03281,Jennifer Fenwick,Cedar Point Capital,226000,open deal with no activity in 6 months
+C. Dorsey,A07760,Becky Ellery,Pinecrest Financial,222000,same person as A00167
+C. Dorsey,A08788,Priya Ellery,Tidewater Partners,220000,state code does not exist
+C. Dorsey,A05520,Joseph Tanaka-Novak,QuarryH ill Capital,218000,firm name is misspelled
+C. Dorsey,A08672,Tariq Wexler,Juniper Lane Advisors,218000,closes before it was created
+C. Dorsey,A04529,Anthony Garrow,Juniper Lane Advisors,210000,phone is missing
+C. Dorsey,A06491,Carlos Thorne,Northwind Advisory,210000,open deal with no activity in 6 months
+C. Dorsey,A04665,Aisha Mercer,Granite Harbor Wealth,209000,phone is missing
+C. Dorsey,A08490,Katherine Nguyen,Ironwood Financial,205000,open deal with no activity in 6 months
+C. Dorsey,A00607,Thomas Garcia,Cedar oPint Capital,201000,firm name is misspelled
+C. Dorsey,A04649,Andrew Fenwick,Alder Ridge Wealth,201000,zip is missing
+C. Dorsey,A05533,Matthew Khan-Garcia,Meridian Oak Partners,196000,email belongs to another firm
+C. Dorsey,A01590,Kwame Reyes,Larkspur Capital,190000,closes before it was created
+C. Dorsey,A06882,Fatima Maddox,Fairmount Advisors,189000,same person as A06280
+C. Dorsey,A02247,Benjamin Dimitrov-Castillo,Eastgate Private Wealth,187000,open deal with no activity in 6 months
+C. Dorsey,A07672,Omar Larsen,Meridian Oak Partners,179000,close date is not a date
+C. Dorsey,A09645,Olga Khan,Dovetail Partners,175000,same person as A02498
+C. Dorsey,A09427,Ingrid Oakes-Moreau,Juniper Lane Advisors,169000,zip is missing
+C. Dorsey,A08307,Kenji Upton,Juniper Lane Advisors,162000,same person as A04702
+C. Dorsey,A08281,Joe Garrow,Meridian Oak Partners,160000,same person as A02513
+C. Dorsey,A08132,Leila Corwin-Moreau,Eastgate Private Wealth,157000,same person as A05704
+C. Dorsey,A09297,Rosa Adeyemi,Juniper Lane Advisors,152000,phone number is not 10 valid digits
+C. Dorsey,A02413,Deborah Nguyen,Bluewater Advisory,150000,phone number is not 10 valid digits
+C. Dorsey,A04970,Margaret,Orchard Street Wealth,139000,last name is missing
+C. Dorsey,A04332,Daniel Novak-Hadad,Bluewater Advisory,135000,same person as A01351
+C. Dorsey,A09312,Michael,Redstone Advisory,134000,last name is missing
+C. Dorsey,A04942,James Patel,Larkspur Capital,133000,same person as A04350
+C. Dorsey,A06296,Robert Corwin,Meridian Oak Partners,130000,same person as A02182
+C. Dorsey,A07874,Samantha Castillo-Ivanov,Bluewater Advisory,127000,closes before it was created
+C. Dorsey,A04936,Wei Corwin,Bluewater Adviory,125000,firm name is misspelled
+C. Dorsey,A02689,Daniel Maddox,Alder Ridge Wealth,121000,state and zip code disagree
+C. Dorsey,A09631,Aisha Chen,Tidewater Partners,121000,"assets look off by a factor of 1,000"
+C. Dorsey,A03245,Matthew Adeyemi,Alder Ridge Wealth,114000,open deal with no activity in 6 months
+C. Dorsey,A02212,Kwame Maddox-Reyes,Granite Harbor Wealth,110000,phone number is not 10 valid digits
+C. Dorsey,A04419,Aisha Ellery,Dovetail Partners,100000,phone number is not 10 valid digits
+C. Dorsey,A06551,Nicholas Doyle-Okafor,Redstone Advisory,100000,state code does not exist
+C. Dorsey,A07639,Victoria Wexler-Tanaka,Granite Harbor Wealth,96000,state and zip code disagree
+C. Dorsey,A06434,Michael Novak,Highfield Capital,94000,close date is not a date
+C. Dorsey,A09075,Alexander Novak,Highfield Capital,88000,same person as A01769
+C. Dorsey,A07558,Thomas Fenwick-Khan,Redstone Advisory,86000,phone is missing
+C. Dorsey,A06930,Olga Adeyemi,Alder Ridge Wealth,85000,same person as A03630
+C. Dorsey,A00844,Diego Rossi,Redstone Advisory,82000,pipeline is negative
+C. Dorsey,A08203,Marco Zeler,Pinecrest Financial,82000,same person as A08081
+C. Dorsey,A01131,Wei Nguyen,Orchard Street Wealth,78000,close_date is missing
+C. Dorsey,A01510,Wei Wexler,Northwind Advisory,67000,email belongs to another firm
+C. Dorsey,A04890,Samantha Yarrow,Kingsbridge Wealth,67000,"assets look off by a factor of 1,000"
+C. Dorsey,A01934,Kwame Norcross,Tidewater Partners,65000,close date is not a date
+C. Dorsey,A02175,Kwame Silva,Alder Ridge Wealth,47000,open deal past its close date
+C. Dorsey,A07557,Carlos Barlow,Juniper Lane Advisors,47000,email is not a real address
+C. Dorsey,A01202,Rosa Ivanov,Granite Harbor Wealth,44000,close date is not a date
+C. Dorsey,A03649,Kenji Barlow-Tanaka,Quarry Hill Capital,44000,state and zip code disagree
+C. Dorsey,A06430,Carlos Ashby,Dovetail Partners,38000,open deal past its close date
+C. Dorsey,A08149,Priya Upton,Fairmount Advisors,38000,email belongs to another firm
+C. Dorsey,A04825,Tariq Dimitrov,Meridian Oak Partners,32000,close date is not a date
+C. Dorsey,A06852,Daniel Adeyemi,Eastgate Private Wealth,25000,same person as A04539
+C. Dorsey,A06184,Benjamin Wexler,Alder Ridge Wealth,22000,phone is missing
+C. Dorsey,A02318,James Zeller-Park,Silverlake Wealth,15000,email is not a real address
+C. Dorsey,A00169,Aisha Prescott,Granite Harbor Wealth,0,email is missing
+C. Dorsey,A00310,Ingrid Hart,Tidewater Partners,0,"assets look off by a factor of 1,000"
+C. Dorsey,A00321,Samantha Dunmore,Granite Harbor Wealth,0,state and zip code disagree
+C. Dorsey,A02112,Kwame Drummond-Santos,Dovetail Partners,0,close date is not a date
+C. Dorsey,A02499,Wei Jarrett,Ironwood Financial,0,state and zip code disagree
+C. Dorsey,A04284,William Maddox-Nguyen,Bluewater Advisory,0,state and zip code disagree
+C. Dorsey,A04991,Deborah Upton-Ivanov,Meridian Oak Partners,0,email is not a real address
+C. Dorsey,A05234,Christopher Doyle,Tidewate Partners,0,firm name is misspelled
+C. Dorsey,A06064,Omar Santos,Highfield Capital,0,close date is not a date
+C. Dorsey,A06868,Anthony Hart,Quarry Hill Cpital,0,firm name is misspelled
+C. Dorsey,A08756,Kwame Fenwick,Bluewater Advisory,0,email is not a real address
+C. Dorsey,A08793,Samantha Oakes,Eastgate Private Wealth,0,close date is not a date
+C. Dorsey,A09159,Wei Adeyemi,Juniper Lane Advisors,0,phone is missing
+C. Dorsey,A09175,Alexander Rossi,Orchard Street Wealth,0,closes before it was created
+C. Dorsey,A09279,Wei Corwin-Moreau,Northwind Advisory,0,close_date is missing
+C. Dorsey,A09319,Rosa Adeyemi,Fairmount Advisors,0,email is not a real address
+C. Dorsey,A09686,Daniel Chen,Bluewater Advisory,0,state code does not exist
+C. Dorsey,A07350,Andrew Wexxler,Northwind Advisory,0,same person as A00019
+C. Dorsey,A06283,Diego Drummond,Meridian Oak Partners,0,same person as A00408
+C. Dorsey,A04187,Katherine Corwin,Fairmount Advisors,0,same person as A00765
+C. Dorsey,A07104,Joseph Doyle,Kingsbridge Wealth,0,same person as A03204
+C. Dorsey,A05578,Tariq Doyle,Quarry Hill Capital,0,same person as A05335
+C. Dorsey,A09400,Omar Farouk,Bluewater Advisory,0,same person as A08737
+E. Frost,A07650,Victoria Zeller-Weber,Quarry Hill Capital,2037000,close_date is missing
+E. Frost,A07108,Kenji Brandt-Chen,Quarry Hill Capital,1786000,same person as A01643
+E. Frost,A02887,Rosa Thorne-Dimitrov,Redstone Advisory,1543000,phone is missing
+E. Frost,A01837,Margaret Santos-Santos,Redstone Advisory,1197000,pipeline is negative
+E. Frost,A06508,Victoria Tanaka,Quarry Hill Capital,1022000,open deal with no activity in 6 months
+E. Frost,A00042,Rebecca Quill,Silverlake Wealth,899000,zip is missing
+E. Frost,A06775,Jennifer Holt,Meridian Oak Partners,880000,pipeline is negative
+E. Frost,A05693,Kwame Dunmroe,Meridian Oak Partners,874000,same person as A03400
+E. Frost,A00546,James Jarrett,Larkspur Capital,715000,open deal past its close date
+E. Frost,A03801,Diego,Tidewater Partners,689000,last name is missing
+E. Frost,A09778,Andrew Eriksen,Tidewater Partners,613000,same person as A08267
+E. Frost,A01277,Margaret Garcia,Kingsbridge Wealth,587000,stage is not on the list
+E. Frost,A02064,Andrew Norcross,Pinecrest Financial,571000,open deal with no activity in 6 months
+E. Frost,A07798,Deb Oakes,Tidewater Partners,548000,same person as A06834
+E. Frost,A01415,Thomas Rossi,Alder Ridge Wealth,547000,pipeline is negative
+E. Frost,A07882,Andrew Zeller,Northwind Advisory,529000,open deal past its close date
+E. Frost,A01124,Diego Garcia,Granite Harbor Wealth,510000,open deal with no activity in 6 months
+E. Frost,A06175,Liz Adeyemi,Eastgate Private Wealth,504000,same person as A03815
+E. Frost,A05322,Aisha Farouk,Pinecrest Financial,467000,"assets look off by a factor of 1,000"
+E. Frost,A02376,Leila Moreau,Fairmount Advisors,439000,stage is not on the list
+E. Frost,A02890,Benjamin Oakes,Silverlake Wealth,403000,phone number is not 10 valid digits
+E. Frost,A01707,Elizabeth Kessler,Juniper Lane Advisors,402000,close_date is missing
+E. Frost,A01333,Omar Ivanov,Redstone Advisory,380000,email is missing
+E. Frost,A01526,Kwame Yarrow,Juniper Lane Advisors,377000,open deal with no activity in 6 months
+E. Frost,A03753,Benjamin Castillo-Weber,Bluewater Advisory,375000,email is missing
+E. Frost,A02372,Tariq Barlow,Larkspur Capital,371000,email belongs to another firm
+E. Frost,A01999,Victoria Corwin-Larsen,Quarry Hill Capital,366000,email belongs to another firm
+E. Frost,A07951,Margaret Crane,Larkspur Capital,360000,stage is not on the list
+E. Frost,A09614,Victoria Prescott,Meridian Oak Partners,355000,same person as A05829
+E. Frost,A00012,Tariq Okafor,Silverlake Wealth,348000,email belongs to another firm
+E. Frost,A03843,Sam Rourke,Dovetail Partners,342000,same person as A00954
+E. Frost,A04421,Aisha Reyes,Redstone Advisory,330000,open deal with no activity in 6 months
+E. Frost,A03871,Leila Eriksen,Kingsbridge Wealth,329000,open deal with no activity in 6 months
+E. Frost,A08618,Rebecca Garcia,Larkspur Capital,325000,close date is not a date
+E. Frost,A03531,Wei Quill,Northwind Advisory,300000,close date is not a date
+E. Frost,A03445,Anthony Farouk,Cedar Point Capital,292000,state and zip code disagree
+E. Frost,A09361,Samantha Patel,Larkspur Capital,291000,same person as A04979
+E. Frost,A05558,Christopher Haddad-Park,Bluewater Advisory,287000,zip is missing
+E. Frost,A04567,Omar Tanaka,Alder Ridge Wealth,282000,close_date is missing
+E. Frost,A06977,Matthew Khan,Cedar Point Capital,280000,open deal with no activity in 6 months
+E. Frost,A09966,Michael Santos-Mensah,Juniper Lane Advisors,268000,phone is missing
+E. Frost,A08500,Diego Kessler,Dovetail Partners,267000,zip is missing
+E. Frost,A02618,Omar Mensah,Quarry Hill Capital,258000,open deal past its close date
+E. Frost,A05538,Carlos Dunmore,Bluewater Advisory,253000,email is not a real address
+E. Frost,A06898,Deborah Doyle,Northwind Advisory,253000,same person as A04491
+E. Frost,A08114,Benjamin Vance-Eriksen,Ironwood Financial,246000,"assets look off by a factor of 1,000"
+E. Frost,A05651,Samantha Okafor,Highfield Capital,242000,"assets look off by a factor of 1,000"
+E. Frost,A08409,Diego Novak,Bluewater Advisory,233000,same person as A03024
+E. Frost,A08238,Olga Park,Bluewater Advisory,229000,pipeline is negative
+E. Frost,A06644,Kenji Corwin-Chen,Meridian Oak Partners,219000,same person as A05787
+E. Frost,A08910,Elizabeth Dunmoer,Fairmount Advisors,211000,same person as A08827
+E. Frost,A04084,Fatima Maddox,Highfield Capital,208000,state code does not exist
+E. Frost,A06101,Nadia Chen,Juniper Lane Advisors,202000,open deal with no activity in 6 months
+E. Frost,A09870,Alexander Doyle,Dovetail Partners,199000,email belongs to another firm
+E. Frost,A09550,Matthew Weber,Quarry Hill Capital,194000,same person as A02739
+E. Frost,A08983,Rosa Vance,Northwind Advisory,194000,same person as A04499
+E. Frost,A00476,Anthony Khan,Granite Harbor Wealth,193000,stage is not on the list
+E. Frost,A03240,Joseph Castillo,Kingsbridge Wealth,192000,same person as A01160
+E. Frost,A08658,Matthew Garcia-Moreau,Larkspur Capital,186000,state code does not exist
+E. Frost,A06554,Wei Novak,Redstone Advisory,181000,pipeline is negative
+E. Frost,A08646,Ingrid Barlow,Dovetail Partners,181000,same person as A03237
+E. Frost,A01174,Elizabeth Hart,Larkspur Capital,175000,zip is missing
+E. Frost,A08604,Andrew Yarrow-Larsen,Highfield Capital,171000,zip is missing
+E. Frost,A05598,Michael Prescott,Dovetail Partners,166000,email is not a real address
+E. Frost,A06994,Wei Wexler,Dovetail Partners,166000,phone is missing
+E. Frost,A09231,Victoria Garrow-Farouk,Orchard Street Wealth,163000,"assets look off by a factor of 1,000"
+E. Frost,A02781,Jennifer Dimitrov-Rossi,Bluewater Advisory,159000,phone number is not 10 valid digits
+E. Frost,A07918,Nadia Selby,Larkspur Capital,151000,same person as A06246
+E. Frost,A08507,Nicholas Brandt-Moreau,Kingsbridge Wealth,147000,closes before it was created
+E. Frost,A09239,Patricia Rourke,Eastgate Private Wealth,147000,close_date is missing
+E. Frost,A07869,Benjamin Novak-Patel,Eastgate Private Wealth,139000,open deal with no activity in 6 months
+E. Frost,A08686,Anthony Wexler,Eastgate Private Wealth,137000,open deal past its close date
+E. Frost,A01812,Rosa Ives-Park,Kingsbridge Wealth,134000,close date is not a date
+E. Frost,A02427,Aisha Wexler,Highfield Capital,132000,open deal with no activity in 6 months
+E. Frost,A04621,Rebecca Holt,Redstone Advisory,126000,open deal with no activity in 6 months
+E. Frost,A09010,Matthew Corwin,Pinecrest Financial,125000,same person as A00928
+E. Frost,A08757,Susan Ellery-Novak,Cedar Point Capital,123000,email belongs to another firm
+E. Frost,A02462,Deborah Adeyemi-Nguyen,Alder Ridge Wealth,122000,close date is not a date
+E. Frost,A02562,Kenji Upton-Santos,Ironwood Financial,122000,"assets look off by a factor of 1,000"
+E. Frost,A05726,Priya Adeyemi,Redstone Advisory,122000,same person as A01679
+E. Frost,A02716,Christopher Doyle-Ivanov,Redstone Advisory,114000,same person as A01896
+E. Frost,A09203,Deborah Drummond,Alder Ridge Wealth,109000,open deal with no activity in 6 months
+E. Frost,A03705,Patricia Vance,Larkspur Capital,108000,open deal with no activity in 6 months
+E. Frost,A06662,Nadia Doyle,Orchard Street Wealth,105000,pipeline is negative
+E. Frost,A03235,William Kessler-Chen,Fairmount Advisors,103000,email belongs to another firm
+E. Frost,A07056,Jennifer Quill,Alder Ridge Wealth,103000,email belongs to another firm
+E. Frost,A07498,Matthew Silva,Silverlake Wealth,103000,close_date is missing
+E. Frost,A05157,Benjamin Maddox,Quarry Hill Capital,94000,"assets look off by a factor of 1,000"
+E. Frost,A01622,Rebecca Khan,Fairmount Advisors,92000,phone is missing
+E. Frost,A05332,Thomas Ashby-Adeyemi,Granite Harbor Wealth,89000,email is not a real address
+E. Frost,A00150,Patricia Mercer,Bluewater Advisory,85000,pipeline is negative
+E. Frost,A06657,Christopher Mensah,Dovetail Partners,84000,zip is missing
+E. Frost,A00788,Katherine Hart,Eastgate Private Wealth,83000,state and zip code disagree
+E. Frost,A09578,Margaret Holt,Highfield Capital,76000,zip is missing
+E. Frost,A07602,Joseph Moreau-Dimitrov,Highfield Capital,74000,open deal past its close date
+E. Frost,A01786,Carlos Rourke-Nguyen,Alder Ridge Wealth,73000,open deal past its close date
+E. Frost,A08913,Patricia Ives-Tanaka,Juniper Lane Advisors,72000,open deal with no activity in 6 months
+E. Frost,A04292,Kenji Selby,Quarry Hill Capital,60000,state and zip code disagree
+E. Frost,A00867,Kenji Tanaka,Eastgate Private Wealth,59000,phone number is not 10 valid digits
+E. Frost,A08290,Jennifer Haddad-Novak,Granite Harbor Wealth,59000,state and zip code disagree
+E. Frost,A03980,Margaret Ivanov,Alder Ridge Wealth,55000,state and zip code disagree
+E. Frost,A03068,Priya Haddad-Brandt,Larkspur Capital,54000,phone is missing
+E. Frost,A07925,Andrew Lorne,Cedar Point Capital,52000,closes before it was created
+E. Frost,A01458,Carlos Park,Pinecrest Financial,46000,phone is missing
+E. Frost,A09025,Aisha Jarrett,Dovetail Partners,46000,zip is missing
+E. Frost,A00485,Diego Thorne,Larkspur Capital,43000,email belongs to another firm
+E. Frost,A07848,Alexander Vance,Juniper Lane Advisors,39000,zip is missing
+E. Frost,A02626,Katherine Rourke,Meridian Oak Partners,38000,pipeline is negative
+E. Frost,A01976,Jennifer Lorne-Larsen,Dovetail Partners,37000,open deal past its close date
+E. Frost,A07930,James Oakes,Pinecrest Financial,36000,open deal with no activity in 6 months
+E. Frost,A06465,Rosa Dimitrov-Tanaka,Redstone Advisory,35000,pipeline is negative
+E. Frost,A06592,Anthony Kessler,Alder Ridge Wealth,33000,phone is missing
+E. Frost,A09935,Daniel Castillo,Kingsbridge Wealth,9000,pipeline is negative
+E. Frost,A00240,Leila Park,Tidewater Partners,0,phone number is not 10 valid digits
+E. Frost,A00768,Joseph Rourke-Okafor,Bluewater Advisory,0,close date is not a date
+E. Frost,A01092,Margaret Dunmore-Brandt,Pinecrestt Financial,0,firm name is misspelled
+E. Frost,A01696,Katherine Ellery,Fairmount Advisors,0,close_date is missing
+E. Frost,A01806,Victoria Fenwick,Eastgtae Private Wealth,0,firm name is misspelled
+E. Frost,A02204,Ingrid Haddad,Fairmount Advisors,0,pipeline is negative
+E. Frost,A02333,Nadia Kessler-Chen,Eastgate Private Wealth,0,zip is missing
+E. Frost,A03661,Kenji Dunmore-Adeyemi,Granite Harbor Wealth,0,closes before it was created
+E. Frost,A04234,Leila Ellery-Silva,Alder Ridge Wealth,0,state and zip code disagree
+E. Frost,A05011,Katherine Ellery,Cdar Point Capital,0,firm name is misspelled
+E. Frost,A05245,Wei Garcia,Fairmount Advisors,0,state and zip code disagree
+E. Frost,A05894,Susan Mensah,Eastgate Private Wealth,0,email is not a real address
+E. Frost,A07162,Diego Dunmore,Silverlake Wealth,0,phone number is not 10 valid digits
+E. Frost,A08493,Fatima Jarrett,Tidewater Partnrs,0,firm name is misspelled
+E. Frost,A08893,Nadia Quill-Reyes,Pinecrest Financial,0,email belongs to another firm
+E. Frost,A09298,Christopher Brandt-Haddad,Highfield Capital,0,close date is not a date
+E. Frost,A09402,Daniel,Pinecrest Financial,0,last name is missing
+E. Frost,A09508,Kwame Brandt,Redstone Advisory,0,"assets look off by a factor of 1,000"
+E. Frost,A09510,Daniel Maddox,Juniper Lane Advisors,0,close date is not a date
+E. Frost,A09782,Michael Yarrow-Reyes,Bluewater Advisory,0,phone number is not 10 valid digits
+E. Frost,A09817,Ben Doyle,Eastgate Private Wealth,0,same person as A00237
+E. Frost,A02486,Katherine Norcross-Castillo,Redstone Advisory,0,same person as A00378
+E. Frost,A01258,William Selby-Haddad,Eastgate Private Wealth,0,same person as A00404
+E. Frost,A04564,Christopher Eriksen-Reyes,Quarry Hill Capital,0,same person as A04200
+E. Frost,A05990,Thomas Upton,Orchard Street Wealth,0,same person as A04768
+E. Frost,A07799,Susan Selby,Cedar Point Capital,0,same person as A06198
+E. Frost,A09337,Susan Drummond,Alder Ridge Wealth,0,same person as A06949
+E. Frost,A08736,Anthony Norcross-Silva,Granite Harbor Wealth,0,same person as A06976
+E. Frost,A09554,Thomas Rourke,Kingsbridge Wealth,0,same person as A07206
+E. Frost,A09332,Michael Haddad-Chen,Bluewater Advisory,0,same person as A07485
+G. Hale,A01811,Michael Mercer,Cedar Point Capital,2541000,email is missing
+G. Hale,A09360,Victoria,Cedar Point Capital,2178000,last name is missing
+G. Hale,A04470,Fatima Prescott,Orchard Street Wealth,1859000,email belongs to another firm
+G. Hale,A02841,Patricia Wexler,Fairmount Advisors,1828000,phone number is not 10 valid digits
+G. Hale,A00165,Andrew Upton-Rossi,Juniper Lane Advisors,1319000,email is not a real address
+G. Hale,A03653,Olga Prescott,Fairmount Advisors,1048000,open deal past its close date
+G. Hale,A04315,Diego Castillo,Redstone Advisory,824000,open deal with no activity in 6 months
+G. Hale,A06300,Thomas Crane,Tidewater Partners,780000,phone is missing
+G. Hale,A06501,Leila Dimitrov,Tidewater Partners,689000,closes before it was created
+G. Hale,A04175,Nadia Adeyemi-Ivanov,Alder Ridge Wealth,659000,open deal past its close date
+G. Hale,A06540,Elizabeth Ivanov-Reyes,Kingsbridge Wealth,639000,open deal with no activity in 6 months; open deal past its close date
+G. Hale,A09230,Victoria Tanaka,Orchard Street Wealth,623000,state code does not exist
+G. Hale,A06667,Anthony Fenwick,Eastgatte Private Wealth,575000,firm name is misspelled
+G. Hale,A06014,Carlos Hart,Larkspur Capital,546000,phone is missing
+G. Hale,A08707,Rosa Zelleer,Orchard Street Wealth,505000,same person as A03505
+G. Hale,A05887,Diego Mensah,Ironwood Financial,472000,phone is missing
+G. Hale,A03527,Elizabeth Garrow,Larkspu rCapital,463000,firm name is misspelled
+G. Hale,A00380,Patricia Doyle,Pinecrest Financial,443000,open deal with no activity in 6 months; open deal past its close date
+G. Hale,A04376,Katherine Jarrett,Meridian Oak Partners,433000,close_date is missing
+G. Hale,A08711,Omar Doyle-Ivanov,Silverlake Wealth,430000,email is missing
+G. Hale,A06256,Jennifer Yarrow,Pinecrest Financial,427000,zip is missing
+G. Hale,A09053,Joseph Dimitrov,Highfield Capital,410000,open deal with no activity in 6 months
+G. Hale,A05102,Kenji Rossi,Bluewater Advisory,394000,close_date is missing
+G. Hale,A03202,Benjamin Yarorw-Weber,Highfield Capital,387000,same person as A01645
+G. Hale,A03040,Diego Upton,Redstone Advisory,378000,email is missing
+G. Hale,A02464,Joseph Lorne,Meridian Oak Partners,375000,open deal with no activity in 6 months
+G. Hale,A00247,Marco Oakes,Juniper Lane Advisors,356000,phone number is not 10 valid digits
+G. Hale,A07847,Joseph Drummond,Redstonne Advisory,352000,firm name is misspelled
+G. Hale,A08625,Fatima Ellery,Quarry Hill Capital,331000,stage is not on the list
+G. Hale,A08908,Elizabeth Wexler,Eastgate Private Wealth,331000,same person as A07482
+G. Hale,A03312,Olga Chen-Eriksen,Tidewater Partners,298000,stage is not on the list
+G. Hale,A07622,Kenji Khan,Ironwood Financcial,273000,firm name is misspelled
+G. Hale,A02390,Katherine Norcross,Dovetail Partners,268000,email is missing
+G. Hale,A08883,Kenji Ellery-Novak,Quarry Hill Capital,255000,email belongs to another firm
+G. Hale,A06207,James Dunmore-Tanaka,Eastgate Private Wealth,253000,open deal past its close date
+G. Hale,A00432,Kenji Ivanov-Castillo,Ironwood Financial,252000,zip is missing
+G. Hale,A02627,Katherine Haddad-Larsen,Fairmount Advisors,247000,closes before it was created
+G. Hale,A08432,Christopher Holt,Quarry Hill Capital,233000,phone is missing
+G. Hale,A09690,Carlos Maddox-Haddad,Bluewater Advisory,225000,closes before it was created
+G. Hale,A05477,James Garrow,Quarry Hill Capital,213000,"assets look off by a factor of 1,000"
+G. Hale,A04958,Diego Adeyemi-Rossi,Juniper Lane Advisors,202000,state code does not exist
+G. Hale,A05847,James Wexler,Cedar Point Capital,200000,same person as A05184
+G. Hale,A00427,Nicholas Tanaka,Quarry Hill Capital,197000,open deal with no activity in 6 months
+G. Hale,A02590,Christopher Thorne,Ironwood Financial,197000,email is missing
+G. Hale,A00889,Thomas Rourke,Silverlake Wealth,192000,phone number is not 10 valid digits
+G. Hale,A07739,Leila Norcross,Fairmount Advisors,188000,open deal past its close date
+G. Hale,A04930,Olga Holt-Okafor,Alder Ridge Wealth,187000,same person as A04191
+G. Hale,A03473,Wei Drummond,Fairmount Advisors,186000,same person as A00679
+G. Hale,A03758,William Lorne,Larkspur Capital,184000,open deal with no activity in 6 months
+G. Hale,A07695,Anthony Ellery,Tidewater Partners,184000,stage is not on the list
+G. Hale,A08127,Rosa Ives,Pinecrest Financial,182000,open deal past its close date
+G. Hale,A02478,Deborah Novak,Pinecrest Financial,176000,open deal past its close date
+G. Hale,A01604,Margaret Park-Patel,Tidewater Partners,174000,state code does not exist
+G. Hale,A03415,Carlos Silva,Redstone Advisory,161000,same person as A02000
+G. Hale,A07301,Victoria Mercer-Silva,Granite Harbor Wealth,147000,closes before it was created
+G. Hale,A07993,Olga Weber,Kingsbridge Wealth,144000,email is missing
+G. Hale,A09062,Olga Kessler,Alder Ridge Wealth,138000,state and zip code disagree
+G. Hale,A03488,Diego Ives,Dovetail Partners,127000,email belongs to another firm
+G. Hale,A06391,Patricia Haddad-Garcia,Orchard Street Wealth,126000,same person as A00983
+G. Hale,A05199,Robert Fenwick,Bluewater Advisory,124000,pipeline is negative
+G. Hale,A02441,Omar Tanaka,Orchard Street Wealth,121000,close date is not a date
+G. Hale,A07892,William Haddad,Fairmount Advisors,116000,state and zip code disagree
+G. Hale,A03554,Andrew Mensah-Moreau,Meridian Oak Partners,107000,"assets look off by a factor of 1,000"
+G. Hale,A09111,Ingrid Adeyemi,Ironwood Financial,107000,open deal with no activity in 6 months
+G. Hale,A03803,Thomas Farouk-Farouk,Alder Ridge Wealth,106000,phone is missing
+G. Hale,A02487,Patricia Yarrow-Santos,Eastgate Private Wealth,102000,open deal with no activity in 6 months
+G. Hale,A05622,Matthew Ashby,Larkspur Capital,94000,open deal past its close date
+G. Hale,A06152,Anthony Hoolt,Silverlake Wealth,93000,same person as A02795
+G. Hale,A04674,Carlos Khan-Haddad,Northwind Advisory,88000,same person as A03454
+G. Hale,A07343,Tariq Novak-Castillo,Northwind Advisory,84000,open deal with no activity in 6 months; open deal past its close date
+G. Hale,A08955,Rosa Ellery,Quarry Hil Capital,84000,firm name is misspelled
+G. Hale,A00204,Nadia Kessler,Alder Ridge Wealth,83000,close_date is missing
+G. Hale,A08274,Jennifer Ives,Fairmount Advisors,82000,close date is not a date
+G. Hale,A03520,Deborah Mercer,Juniper Lane Advisors,81000,same person as A00133
+G. Hale,A03513,Margaret Maddox,Ironwood Financial,80000,open deal past its close date
+G. Hale,A06903,Nicholas Upton,Meridian Oak Partners,78000,email belongs to another firm
+G. Hale,A09957,Nadia Santos--Ivanov,Tidewater Partners,61000,same person as A06273
+G. Hale,A07119,Olga Dunmore,Larkspur Capital,61000,same person as A06437
+G. Hale,A02222,William Corwin,Larkspur Capital,58000,open deal with no activity in 6 months
+G. Hale,A07690,Matthew Chen,Fairmount Advisors,55000,phone number is not 10 valid digits
+G. Hale,A07367,Samantha Haddad,Northwind Advisory,54000,same person as A03619
+G. Hale,A06987,Marco Barlow,Dovetail Partners,53000,phone is missing
+G. Hale,A07375,Thomas Rourke,Cedar Point Capital,52000,state code does not exist
+G. Hale,A07613,Wei Reyes,Alder Ridge Wealth,52000,open deal with no activity in 6 months
+G. Hale,A06390,Anthony Wexler,Orchard Street Wealth,46000,"assets look off by a factor of 1,000"
+G. Hale,A08530,Michael Drummond,Eastgate Private Wealth,40000,state and zip code disagree
+G. Hale,A02533,Victoria Park,Northwind Advisory,39000,"assets look off by a factor of 1,000"
+G. Hale,A07337,Thomas Barlow,Redstone Advisory,39000,same person as A03091
+G. Hale,A04531,Michael Kessler,Silverlake Wealth,32000,phone number is not 10 valid digits
+G. Hale,A09786,Carlos Khan,Alder Ridge Wealth,30000,pipeline is negative
+G. Hale,A00426,Aisha Holt,Dovetail Partners,0,closes before it was created
+G. Hale,A00678,Michael Ivanov,Orchard Street Wealth,0,email is not a real address
+G. Hale,A00911,Christopher Fenwick,Bluewater Advisory,0,close_date is missing
+G. Hale,A01004,Benjamin Novak,Silverlake Wealth,0,state and zip code disagree
+G. Hale,A02491,Joseph Adeyemi,Highfield Capital,0,state and zip code disagree
+G. Hale,A03576,Nicholas Garrow,Alder Ridge Wealth,0,"assets look off by a factor of 1,000"
+G. Hale,A03613,Alexander Hart,Fairmount Advisors,0,phone number is not 10 valid digits
+G. Hale,A03671,Kwame Weber,Fairmount Advisors,0,closes before it was created
+G. Hale,A04037,Kwame Drummond,Tidewater Partners,0,close date is not a date
+G. Hale,A04439,Rebecca Novak-Chen,Northwind Advisory,0,phone number is not 10 valid digits
+G. Hale,A04750,Katherine Santos,Silverlake Wealth,0,"assets look off by a factor of 1,000"
+G. Hale,A05410,Katherine Barlow,Alder Ridge Wealth,0,email is missing
+G. Hale,A06568,Aisha Upton,Eastgate Private Wealth,0,closes before it was created
+G. Hale,A07859,Carlos Weber-Tanaka,Rdstone Advisory,0,firm name is misspelled
+G. Hale,A07937,Christopher Maddox,Tidewater Partners,0,pipeline is negative
+G. Hale,A08036,Jennifer Upton-Novak,Kingsbridge Wealth,0,state and zip code disagree
+G. Hale,A08782,Victoria Khan,RedstoneA dvisory,0,firm name is misspelled
+G. Hale,A08811,James Castillo-Park,Alder Ridge Wealth,0,close date is not a date
+G. Hale,A09682,Nicholas Doyle,Kingsbridge Wealth,0,phone is missing
+G. Hale,A09040,Bob Castillo,Pinecrest Financial,0,same person as A00553
+G. Hale,A03280,Christopher Reyes,Kingsbridge Wealth,0,same person as A00583
+G. Hale,A06258,Wei Yarrow,Larkspur Capital,0,same person as A00631
+G. Hale,A01725,Carlos Maddox,Silverlake Wealth,0,same person as A00921
+G. Hale,A05390,Thomas Farouk,Juniper Lane Advisors,0,same person as A02492
+G. Hale,A04211,Olga Tanaka-Farouk,Eastgate Private Wealth,0,same person as A03447
+G. Hale,A09878,Rebecca Rourke-Park,Highfield Capital,0,same person as A09487
+I. Jensen,A08465,Daniel Zeller,Quarry Hill Capital,1519000,phone number is not 10 valid digits
+I. Jensen,A01984,Patricia Corwin-Eriksen,Fairmount Advisors,1267000,open deal with no activity in 6 months
+I. Jensen,A03308,Fatima Norcross,Silverlake Wealth,1223000,email is not a real address
+I. Jensen,A07021,Omar Farouk-Santos,Juniper Lane Advisors,1086000,email is missing
+I. Jensen,A08755,Benjamin Khan,Northwind Advisory,1014000,same person as A02780
+I. Jensen,A07317,Tariq Farouk-Khan,Bluewater Advisory,912000,open deal with no activity in 6 months
+I. Jensen,A06905,Deborah Khan,Tidewater Partners,907000,"assets look off by a factor of 1,000"
+I. Jensen,A09650,Elizabeth Larsen,Larkspur Capital,899000,email is not a real address
+I. Jensen,A02516,Aisha Ashby,Dovetail Partners,853000,open deal with no activity in 6 months
+I. Jensen,A09848,Marco Park,Silverlake Wealth,777000,open deal with no activity in 6 months
+I. Jensen,A07531,Alexander Weber,Pinecrest Financial,705000,phone is missing
+I. Jensen,A09248,Nicholas Jarrett,Kingsbridge Wealth,647000,state and zip code disagree
+I. Jensen,A02708,James Adeyemi,Eastgate Private Wealth,548000,open deal past its close date
+I. Jensen,A02606,Marco Larsen,Northwind Advisory,545000,state and zip code disagree
+I. Jensen,A04468,William Corwin-Ivanov,Meridian Oak Partners,500000,open deal with no activity in 6 months
+I. Jensen,A07782,Christopher Weber-Nguyen,Bluewater Advisory,499000,open deal with no activity in 6 months
+I. Jensen,A09182,James Zeller,Bluewater dvisory,497000,firm name is misspelled
+I. Jensen,A09367,Omar Khan,Meridian Oak Partners,494000,phone is missing
+I. Jensen,A00286,Andrew Kessler,Alder Ridge Wealth,491000,closes before it was created
+I. Jensen,A09740,Katherine Rossi-Weber,Orchard Street Wealth,464000,same person as A06428
+I. Jensen,A01251,Rosa Corwin,Orchard Street Wealth,446000,"assets look off by a factor of 1,000"
+I. Jensen,A03800,Rosa Upton,Orchard Street Wealth,446000,open deal with no activity in 6 months
+I. Jensen,A01022,Aisha Ives,Cedar Point Capital,438000,open deal with no activity in 6 months
+I. Jensen,A04667,Diego Yarrow-Silva,Redstone Advisory,422000,same person as A03185
+I. Jensen,A04728,Thomas Eriksen,Alder Ridge Wealth,402000,email is not a real address
+I. Jensen,A00143,Rosa Thorne,Silverlake Wealth,388000,email is missing
+I. Jensen,A02766,Leila Drummond,Juniper Lane Advisors,383000,email belongs to another firm
+I. Jensen,A03838,Omar Holt,Orchard Street Wealth,383000,close date is not a date
+I. Jensen,A09399,James Hart,Northwind Advisory,380000,stage is not on the list
+I. Jensen,A09754,Victoria Jarrett-Novak,Tidewater Partners,378000,open deal past its close date
+I. Jensen,A00798,Katherine Vance,Granite Harbor Wealth,356000,open deal past its close date
+I. Jensen,A03377,Daniel Adeyemi,Bluewater Advisory,342000,open deal past its close date
+I. Jensen,A06836,Carlos Brandt,Kingsbridge Wealth,340000,"assets look off by a factor of 1,000"
+I. Jensen,A02848,Aisha Jarrett,Dovetail Partners,332000,close_date is missing
+I. Jensen,A04852,William Yarrow,Granite Harbor Wealth,331000,state code does not exist
+I. Jensen,A09599,Deborah Norcross,Juniper Lane Advisors,327000,email is not a real address
+I. Jensen,A03548,Bob Dunmore,Alder Ridge Wealth,322000,same person as A02344
+I. Jensen,A03543,Wei Santos,Ironwood Financial,305000,open deal past its close date
+I. Jensen,A01777,Elizabeth Kessler-Santos,Orchard Street Wealth,301000,open deal with no activity in 6 months
+I. Jensen,A00818,Rebecca Corwin,Eastgate Private Wealth,298000,open deal with no activity in 6 months; open deal past its close date
+I. Jensen,A08514,Christopher Yarrow-Rossi,Larkspur Capital,297000,phone number is not 10 valid digits
+I. Jensen,A07472,Victoria Fenwick-Rossi,Northwind Advisory,292000,stage is not on the list
+I. Jensen,A07741,Victoria,Tidewater Partners,286000,last name is missing
+I. Jensen,A00791,Rebecca Quill,Redstone Advisory,285000,closes before it was created
+I. Jensen,A04104,Tariq Garcia-Patel,Redstone Advisory,274000,close date is not a date
+I. Jensen,A04012,Carlos Weber,Alder Ridge Wealth,272000,zip is missing
+I. Jensen,A09083,Alexander Novak,Silverlake Wealth,264000,email is not a real address
+I. Jensen,A00211,Samantha Oakes-Khan,Tidewater Partners,261000,open deal past its close date
+I. Jensen,A08675,Nicholas Oakes,Northwind Advisory,221000,stage is not on the list
+I. Jensen,A07383,Fatima Drummond,Meridian Oak Partners,210000,same person as A04447
+I. Jensen,A03288,James Oakes-Brandt,Northwind Advisory,209000,email is missing
+I. Jensen,A09204,Jennifer Ivanov-Khan,Granite Harbor Wealth,205000,stage is not on the list
+I. Jensen,A07913,Anthony Ivanov,Pinecrest Financial,204000,phone number is not 10 valid digits
+I. Jensen,A00334,Benjamin Crane,Fairmount Advisors,186000,zip is missing
+I. Jensen,A09099,Rosa Zeller,Highfield Capital,186000,email is not a real address
+I. Jensen,A02114,William Park,Meridian Oak Partners,177000,"assets look off by a factor of 1,000"
+I. Jensen,A01677,Olga Hart-Novak,Meridian Oak Partners,168000,closes before it was created
+I. Jensen,A02607,Carlos Garrow,Redstone Advisory,147000,stage is not on the list
+I. Jensen,A07811,Kenji Ivanov-Park,Alder Ridge Wealth,147000,email is not a real address
+I. Jensen,A08789,William Garrow-Dimitrov,Larkspur Capital,145000,open deal with no activity in 6 months
+I. Jensen,A07298,James Wexler,Bluewater Advisory,142000,open deal past its close date
+I. Jensen,A07184,Omar Khan,Dovetail Partners,142000,same person as A05501
+I. Jensen,A02784,Alexander Moreau-Moreau,Bluewater Advisory,141000,"assets look off by a factor of 1,000"
+I. Jensen,A00186,Priya Garcia,Ironwood Financial,140000,zip is missing
+I. Jensen,A03257,Victoria Prescott-Haddad,Larkspur Capital,137000,open deal past its close date
+I. Jensen,A03206,Matthew Brandt-Weber,Ironwood Financial,136000,state code does not exist
+I. Jensen,A02202,Leila Wexler,Meridian Oak Partners,131000,closes before it was created
+I. Jensen,A06550,Robert Okafor-Rossi,Cedar Point Capital,129000,open deal past its close date
+I. Jensen,A09945,Daniel Santos,Granite Harbor Wealth,128000,close date is not a date
+I. Jensen,A00969,Elizabeth Garrow,Adler Ridge Wealth,126000,firm name is misspelled
+I. Jensen,A07999,Jennifer Maddox,Pinecrest Financial,121000,close_date is missing
+I. Jensen,A05151,Carlos Haddad,Larkspur Capital,119000,open deal past its close date
+I. Jensen,A04306,Jennifer Farouk,Alder Ridge Wealth,117000,stage is not on the list
+I. Jensen,A01630,Alexander Hart-Okafor,Dovetail Partners,116000,open deal past its close date
+I. Jensen,A06741,Michael Norcross-Larsen,Tidewater Partners,112000,open deal with no activity in 6 months
+I. Jensen,A04591,Fatima Garrw,Larkspur Capital,112000,same person as A01889
+I. Jensen,A08438,Marco Moreau,Pinecrest Financial,98000,email is not a real address
+I. Jensen,A05928,Deborah Prescott,Ironwood Financial,95000,open deal with no activity in 6 months
+I. Jensen,A09991,Omar Eriksen,Redstone Advisory,95000,email is not a real address
+I. Jensen,A06110,Aisha Dimitrov,Alder Ridge Wealth,94000,open deal with no activity in 6 months
+I. Jensen,A06069,Wei Farouk,Dovetail Partners,93000,same person as A04494
+I. Jensen,A05458,Nadia Yarrow,Redstone Advisory,86000,email is missing
+I. Jensen,A07192,Olga,Silverlake Wealth,81000,last name is missing
+I. Jensen,A07213,Samantha Adeyemi-Moreau,Cedar Point Capital,81000,same person as A05048
+I. Jensen,A02543,Michael Mercer,Alder Ridge Wealth,78000,zip is missing
+I. Jensen,A04590,Nadia Ives,Highfield Capital,77000,same person as A00188
+I. Jensen,A08946,Patricia Kessler-Chen,Highfield Capital,77000,same person as A04808
+I. Jensen,A08774,Christopher Eriksen,Quarry Hill Capital,73000,same person as A05172
+I. Jensen,A03363,Victoria Thorne,Dovetail Partners,67000,phone number is not 10 valid digits
+I. Jensen,A09143,Michael Tanaka,Highfield Capital,58000,close date is not a date
+I. Jensen,A09078,Jennifer Quill,Cedar Point Capital,53000,same person as A04063
+I. Jensen,A02108,Alexander Zeller-Chen,Meridian Oak Partners,52000,open deal with no activity in 6 months
+I. Jensen,A08382,Fatima,Granite Harbor Wealth,51000,last name is missing
+I. Jensen,A06870,Kenji Adeyemi,Eastgate Private Wealth,49000,"assets look off by a factor of 1,000"
+I. Jensen,A08317,Nicholas Dimitrov-Dimitrov,Cedar Point Capital,47000,open deal with no activity in 6 months
+I. Jensen,A03332,Kwame Lorne,Dovetail Partners,41000,zip is missing
+I. Jensen,A04202,Sam Eriksen,Dovetail Partners,41000,same person as A02820
+I. Jensen,A04206,Nicholas Ivanov-Khan,Highfield Capital,35000,stage is not on the list
+I. Jensen,A04546,Andrew Adeyemi,Redstone Advisory,34000,email is not a real address
+I. Jensen,A02295,Rosa Brandt,Larkspur Capital,28000,close date is not a date
+I. Jensen,A08915,Rosa Rourke-Patel,Pinecrest Financial,26000,same person as A03751
+I. Jensen,A05225,Omar Khan,Pinecrest Financial,12000,pipeline is negative
+I. Jensen,A00144,Wei Haddad,Cedar Point Capital,0,closes before it was created
+I. Jensen,A02091,Anthony Barlow,Northwind Advisory,0,email is missing
+I. Jensen,A02201,Anthony Jarrett,Fairmount Advisors,0,state and zip code disagree
+I. Jensen,A02909,Nadia Garrow,Alder Ridge Wealth,0,email belongs to another firm; same person as A00238
+I. Jensen,A04251,Tariq Dunmore-Park,Dovetail Partners,0,email belongs to another firm
+I. Jensen,A05031,Ingrid Mensah-Brandt,Iroonwood Financial,0,firm name is misspelled
+I. Jensen,A05464,Daniel Wexler,Quarry Hill Capital,0,close_date is missing
+I. Jensen,A06340,Matthew Brandt,Highfield Capital,0,state and zip code disagree
+I. Jensen,A08519,Deborah Silva,Tidewater Partners,0,zip is missing
+I. Jensen,A00463,Nadia Crane,Redstone Advisory,0,same person as A00202
+I. Jensen,A09384,Patricia Silva-Okafor,Granite Harbor Wealth,0,same person as A00756
+I. Jensen,A08743,Susan Kesler-Ivanov,Granite Harbor Wealth,0,same person as A01381
+I. Jensen,A05129,Alexander CraneR-eyes,Eastgate Private Wealth,0,same person as A03242
+I. Jensen,A06172,Katherine Ellery,Meridian Oak Partners,0,same person as A03369
+I. Jensen,A09861,Alexander Castillo-Adeyemi,Orchard Street Wealth,0,same person as A07194
+K. Lowe,A03422,Margaret Doyle,Eastgate Private Wealth,1379000,close date is not a date
+K. Lowe,A04962,Tariq Quill-Rossi,Granite Harbor Wealth,1323000,open deal past its close date
+K. Lowe,A01945,Kwame Novak,Northwind Advisory,1236000,email is missing
+K. Lowe,A06096,Michael Selby,Quarry Hill Capital,1224000,phone number is not 10 valid digits
+K. Lowe,A04985,Fatima Wexler,Orchard Street Wealth,1151000,zip is missing
+K. Lowe,A01430,Thomas Tanaka-Dimitrov,Meridian Oak Partners,1051000,closes before it was created
+K. Lowe,A05888,Fatima,Meridian Oak Partners,945000,last name is missing
+K. Lowe,A01975,Thomas Selby,Fairmount Advisors,913000,email belongs to another firm
+K. Lowe,A02083,Fatima Zeller,Cedar Point Capital,902000,open deal past its close date
+K. Lowe,A01175,Benjamin Okafor,Cedar Point Capital,798000,open deal with no activity in 6 months
+K. Lowe,A05526,Kenji Khan-Rossi,Orchard Street Wealth,774000,open deal with no activity in 6 months
+K. Lowe,A07125,Daniel Silva,Northwind Advisory,738000,email is not a real address
+K. Lowe,A03441,Tariq Farouk-Tanaka,Cedar Point Capital,730000,close date is not a date
+K. Lowe,A07067,Rosa Jarrett,Larkspur Capital,723000,open deal with no activity in 6 months
+K. Lowe,A07748,Nicholas,Dovetail Partners,705000,last name is missing
+K. Lowe,A09995,Victoria Park,Dovetail Pratners,689000,firm name is misspelled
+K. Lowe,A04668,Omar Moreau,Granite Harbor Wealth,621000,email belongs to another firm
+K. Lowe,A08571,Victoria Okafor,Larkspur Capital,619000,same person as A07611
+K. Lowe,A00171,Nadia Barlow,Cedar Point Capital,543000,email is not a real address
+K. Lowe,A02021,Nicholas Wexler,Redstone Advisory,540000,open deal past its close date
+K. Lowe,A06734,Fatima Okafor,Redstone Advisory,540000,stage is not on the list
+K. Lowe,A07710,Robert Rossi-Farouk,Tidewater Partners,540000,open deal past its close date
+K. Lowe,A08172,Diego Ives,Orchard Street Wealth,492000,open deal with no activity in 6 months
+K. Lowe,A04401,Victoria Haaddad,Kingsbridge Wealth,477000,same person as A03600
+K. Lowe,A07519,Carlos Drummond,Dovetail Partners,456000,pipeline is negative
+K. Lowe,A09651,Priya Park,Bluewater Advisory,449000,close date is not a date
+K. Lowe,A06821,Priya Park,Silverlake Wealth,448000,same person as A04961
+K. Lowe,A05998,Olga Santos,Highfield Capital,447000,close_date is missing
+K. Lowe,A03571,Omar Maddox,Redstone Advisory,406000,phone is missing
+K. Lowe,A09506,Kenji Upton,Kingsbridge Wealth,404000,stage is not on the list
+K. Lowe,A09302,Christopher,Meridian Oak Partners,395000,last name is missing
+K. Lowe,A01073,Daniel Corwin,Redstone Advisory,379000,email is missing
+K. Lowe,A05514,Robert Novak,Orchard Street Wealth,377000,open deal past its close date
+K. Lowe,A08297,Deborah Corwin,Kingsbridge Wealth,365000,zip is missing
+K. Lowe,A03851,Victoria Larsen,Redstone Advisory,357000,email belongs to another firm; same person as A03651
+K. Lowe,A09573,James Crane,Pinecrest Financial,351000,open deal with no activity in 6 months
+K. Lowe,A07057,Margaret Adeyemi,Tidewater Partners,348000,same person as A05391
+K. Lowe,A00529,Ingrid Barlow-Brandt,Alder Ridge Wealth,345000,state code does not exist
+K. Lowe,A02736,Anthony Reyes,Ironwood Financial,342000,"assets look off by a factor of 1,000"
+K. Lowe,A02944,James Weber,Kingsbridge Wealth,328000,state code does not exist
+K. Lowe,A04758,Leila Quill-Garcia,Cedar Point Capital,324000,open deal with no activity in 6 months
+K. Lowe,A06081,Thomas Selby,Cedar Point Capital,322000,email belongs to another firm
+K. Lowe,A06944,Anthony Barlow-Haddad,Silverlake Wealth,312000,phone is missing
+K. Lowe,A06765,Jennifer Rourke,Kingsbridge Wealth,307000,phone number is not 10 valid digits
+K. Lowe,A00271,Leila,Larkspur Capital,298000,last name is missing
+K. Lowe,A04212,Daniel Lorne,Cedar Point Capital,285000,same person as A01373
+K. Lowe,A09556,Marco Novak,Pinecrest Financial,282000,open deal with no activity in 6 months; open deal past its close date
+K. Lowe,A05077,Olga Eriksen,Orchard Street Wealth,278000,close_date is missing
+K. Lowe,A09780,Margaret Maddox,Larkspur Capital,273000,close date is not a date
+K. Lowe,A07429,Diego Adeyemi,Cedar Point Capital,270000,close_date is missing
+K. Lowe,A05721,Kenji Okafor,Quarry Hill Capital,267000,same person as A02287
+K. Lowe,A03508,Victoria Zeller-Larsen,Bluewater Advisory,265000,open deal past its close date
+K. Lowe,A05228,Omar Patel,Dovetail Partners,255000,open deal with no activity in 6 months
+K. Lowe,A00350,Diego Mercer,Tidewater Partners,248000,phone number is not 10 valid digits
+K. Lowe,A03852,Nicholas Garcia-Okafor,Redstone Advisory,244000,close_date is missing
+K. Lowe,A06056,Christopher Ives-Farouk,Juniper Lane Advisors,242000,same person as A00974
+K. Lowe,A02544,Benjamin Norcross-Adeyemi,Alder Ridge Wealth,237000,email is not a real address
+K. Lowe,A03409,Nadia Oakes,Redstone Advisory,235000,open deal with no activity in 6 months
+K. Lowe,A09055,Marco Mercer,Quarry Hill Capital,235000,state and zip code disagree
+K. Lowe,A02105,Matthew Reyes,Juniper Lane Advisors,233000,close_date is missing
+K. Lowe,A04535,Patricia Hart,Eastgate Private Wealth,216000,same person as A01459
+K. Lowe,A07295,Sue Patel,Kingsbridge Wealth,212000,same person as A02815
+K. Lowe,A08588,Matthew Castillo,Larkspur Capital,201000,"assets look off by a factor of 1,000"
+K. Lowe,A06121,James Norcross,Alder Ridge Welath,199000,firm name is misspelled
+K. Lowe,A07207,Kenji Moreau-Farouk,Alder Ridge Wealth,192000,pipeline is negative
+K. Lowe,A02027,Priya Lorne,Orchard Street Wealth,187000,email is not a real address
+K. Lowe,A07420,Tony Thorne-Brandt,Cedar Point Capital,187000,same person as A04730
+K. Lowe,A07400,Patricia Nguyen,Larkspur Capital,185000,phone is missing
+K. Lowe,A08967,Wei Ives,Granite Harbor Wealth,185000,"assets look off by a factor of 1,000"
+K. Lowe,A07921,Deborah Fenwick,Bluewater Advisory,185000,same person as A00540
+K. Lowe,A08416,Thomas Tanaka,Granite Harbor Wealth,184000,open deal past its close date
+K. Lowe,A04576,James Rossi,Redstone Advisory,182000,state and zip code disagree
+K. Lowe,A04112,Deborah Nguyen,Cedar Point Capital,180000,same person as A02316
+K. Lowe,A09830,Tony Okafor,Bluewater Advisory,180000,same person as A06189
+K. Lowe,A00132,Daniel Chen,Bluewater Advisory,178000,open deal past its close date
+K. Lowe,A07610,Omar Ives,Cedar Point Capital,176000,same person as A04478
+K. Lowe,A01581,Ingrid Nguyen,Granite Harbor Wealth,171000,same person as A00319
+K. Lowe,A03407,Joseph Doyle,Eastgate Private Wealth,162000,email is not a real address
+K. Lowe,A02197,Susan Lorne,Orchard Street Wealth,160000,open deal with no activity in 6 months
+K. Lowe,A05301,Omar Vance,Ironwood Financial,154000,phone number is not 10 valid digits
+K. Lowe,A05295,Michael Eriksen,Bluewater Advisory,144000,email is missing
+K. Lowe,A07669,Matthew Ashby,Redstone Advisory,142000,phone is missing
+K. Lowe,A01947,Samantha Yarrow-Dimitrov,Tidewater Partners,133000,open deal past its close date
+K. Lowe,A04370,Robert Park,Dovetail Partners,130000,phone number is not 10 valid digits
+K. Lowe,A09626,Nicholas Larsen-Khan,Alder Ridge Wealth,123000,close_date is missing
+K. Lowe,A00041,Deborah Silva-Reyes,Cedar Point Capital,117000,state and zip code disagree
+K. Lowe,A02073,Rosa Wexler,Redstone Advisory,114000,open deal with no activity in 6 months
+K. Lowe,A02402,Victoria Vance-Reyes,Ironwood Financial,110000,phone is missing
+K. Lowe,A03155,Tariq Wexler-Khan,Quarry Hill Capital,109000,open deal with no activity in 6 months; open deal past its close date
+K. Lowe,A04487,Alexander Dunmore,Bluweater Advisory,109000,firm name is misspelled
+K. Lowe,A00455,Benjamin Nguyen-Okafor,Pinecrest Financial,103000,stage is not on the list
+K. Lowe,A03298,Margaret Rourke,Redstone Advisory,102000,state and zip code disagree
+K. Lowe,A08515,Omar Jarrett,Highfield Capital,99000,same person as A00658
+K. Lowe,A03366,Priya Dunmore,Silverlake Wealth,94000,open deal with no activity in 6 months
+K. Lowe,A06422,Benjamin Mercer,Kingsbridge Wealth,86000,stage is not on the list
+K. Lowe,A06497,Rosa,Eastgate Private Wealth,86000,last name is missing
+K. Lowe,A01162,Tariq Crane,Tidewater Partners,85000,close_date is missing
+K. Lowe,A01324,Anthony Garcia,Kingsbridge Wealth,81000,state and zip code disagree
+K. Lowe,A02433,Katherine Holt,Meridian Oak Partners,78000,zip is missing
+K. Lowe,A08501,Deborah Garrow-Park,Granite Harbor Wealth,74000,same person as A05252
+K. Lowe,A07708,Carlos Mensah,Granite Harbor Wealth,72000,state and zip code disagree
+K. Lowe,A06671,Elizabeth,Fairmount Advisors,65000,last name is missing
+K. Lowe,A00851,Andrew Rourke,Orchard Street Wealth,63000,phone is missing
+K. Lowe,A00383,James Norcross-Silva,Tidewater Partners,51000,email is not a real address
+K. Lowe,A03195,Carlos Holt,Redstone Advisory,51000,same person as A01641
+K. Lowe,A07688,Nicholas Ivanov,Larkspur Capital,48000,close_date is missing
+K. Lowe,A00971,Andrew Lorne,Alder Ridge Wealth,46000,phone is missing
+K. Lowe,A03989,Joseph Maddox,Tidewater Partners,45000,stage is not on the list
+K. Lowe,A07169,Fatima Upton,Highfield Capital,45000,email is missing
+K. Lowe,A09041,Jennifer Thorne-Reyes,Granite Harbor Wealth,43000,same person as A05840
+K. Lowe,A03861,Anthony Rossi-Farouk,Ironwood Financial,42000,open deal with no activity in 6 months; open deal past its close date
+K. Lowe,A06356,Nicholas Zeller,Meridian Oak Partners,40000,open deal past its close date
+K. Lowe,A07239,Nadia Tanaka-Rossi,Orchard Street Wealth,39000,close_date is missing
+K. Lowe,A08473,Christopher Ives,Northwind Advisory,38000,stage is not on the list
+K. Lowe,A08181,Priya Hart,Dovetail Partners,33000,same person as A01417
+K. Lowe,A02851,Rosa Tanaka-Novak,Ironwood Financial,32000,close_date is missing
+K. Lowe,A06736,Alex Ives,Kingsbridge Wealth,25000,same person as A06078
+K. Lowe,A00995,Fatima Patel-Garcia,Silverlake Wealth,0,phone is missing
+K. Lowe,A01523,Fatima Maddox,Quarry Hill Capital,0,"assets look off by a factor of 1,000"
+K. Lowe,A01726,Rebecca Upton,Highfield Capital,0,state code does not exist
+K. Lowe,A02258,Matthew Jarrett-Castillo,Juniper Lane Advisors,0,email belongs to another firm
+K. Lowe,A03109,Nicholas Wexler-Novak,Alder Ridge Wealth,0,state code does not exist
+K. Lowe,A03258,Rebecca Barlow,Dovetail Partners,0,phone is missing
+K. Lowe,A05439,Ingrid Brandt,Pinecrest Financial,0,pipeline is negative
+K. Lowe,A05793,Alexander Doyle,Dovetail Partners,0,phone number is not 10 valid digits
+K. Lowe,A08611,Michael Zeller,Tidewater Partners,0,email is not a real address
+K. Lowe,A09004,Omar Silva,Fairmount Advisors,0,state code does not exist
+K. Lowe,A09310,Leila Park,Cedar Point Capital,0,phone is missing
+K. Lowe,A09366,Christopher Rourke,Dovetail Partners,0,state code does not exist
+K. Lowe,A09439,Michael Dunmore,Highfiield Capital,0,firm name is misspelled
+K. Lowe,A09478,Benjamin Barlow,Eastgate Private Wealth,0,zip is missing
+K. Lowe,A01224,Thomas Drummond,Pinecrest Financial,0,same person as A00836
+K. Lowe,A07890,Omar Khan,Pinecrest Financial,0,same person as A00964
+K. Lowe,A03828,Elizabeth Farouk,Ironwood Financial,0,same person as A02573
+K. Lowe,A08547,Christopher Reyes,Fairmount Advisors,0,same person as A02694
+K. Lowe,A07272,William Novak,Ironwood Financial,0,same person as A03269
+K. Lowe,A05952,Anthony Eriksen,Ironwood Financial,0,same person as A04126
+K. Lowe,A07529,Christopher Kessler,Kingsbridge Wealth,0,same person as A04242
+K. Lowe,A07767,Matthew Tanaka,Pinecrest Financial,0,same person as A05571
+M. Nash,A02827,Katherine Garrow,Eastgatte Private Wealth,1688000,firm name is misspelled
+M. Nash,A08991,Andrew Ellery,Juniper Lane Advisors,1255000,same person as A00296
+M. Nash,A04805,James Okafor,Eastgate Private Wealth,1161000,same person as A02687
+M. Nash,A04997,Katherine Ives,Meridian Oak Partners,872000,same person as A03265
+M. Nash,A07351,Diego Yarrow,Silverlake Wealth,851000,open deal with no activity in 6 months
+M. Nash,A02264,Rebecca Zeller,Tidewater Partners,823000,close date is not a date
+M. Nash,A08214,Leila Tanaka,Meridian Oak Partners,726000,closes before it was created
+M. Nash,A04299,Thomas Hart,Bluewatter Advisory,706000,firm name is misspelled
+M. Nash,A08330,Victoria Reyes,Tidewater Partners,680000,"assets look off by a factor of 1,000"
+M. Nash,A01988,Carlos,Cedar Point Capital,672000,last name is missing
+M. Nash,A08557,Ingrid Holt-Eriksen,Orchard Street Wealth,669000,same person as A05613
+M. Nash,A08108,Diego Barlow,SilverlakeW ealth,633000,firm name is misspelled
+M. Nash,A03147,Michael Nguyen-Farouk,Ironwood Financial,629000,email is not a real address
+M. Nash,A09354,Matt Weber,Pinecrest Financial,614000,same person as A06579
+M. Nash,A04543,Benjamin Silva-Park,Larkspur Capital,552000,stage is not on the list
+M. Nash,A04762,Marco Park,Eastgate Private Wealth,526000,same person as A02636
+M. Nash,A07238,Jennifer Mercer,Bluewater Advisory,515000,open deal with no activity in 6 months
+M. Nash,A06455,Wei Ashby,Fairmount Advisors,510000,closes before it was created
+M. Nash,A05183,Wei Kessler,Juniper Lane Advisors,478000,zip is missing
+M. Nash,A08372,Matthew Fenwick,Meridian Oak Partners,459000,same person as A04785
+M. Nash,A03162,Marco Tanaka,Orchard Street Wealth,447000,state code does not exist
+M. Nash,A09725,Fatima Holt-Ivanov,Bluewater Advisory,428000,close_date is missing
+M. Nash,A05086,William Jarrett-Adeyemi,Granite Harbor Wealth,426000,email is not a real address
+M. Nash,A02029,Rosa Wexler-Silva,Redstone Advisory,391000,open deal with no activity in 6 months
+M. Nash,A06610,Deborah Selby-Novak,Kingsbridge Wealth,386000,same person as A03985
+M. Nash,A05751,Joseph Silva,Cedar Point Capital,373000,phone is missing
+M. Nash,A01693,Leila Larsen,Silverlake Wealth,323000,state code does not exist
+M. Nash,A01376,Thomas Upton,Tidewater Partners,322000,open deal with no activity in 6 months
+M. Nash,A05114,Matt Selby-Larsen,Granite Harbor Wealth,316000,same person as A04177
+M. Nash,A04396,Wei Dunmore,Meridian Oak Partners,311000,stage is not on the list
+M. Nash,A07146,Elizabeth Patel,Orchard Street Wealth,297000,closes before it was created
+M. Nash,A02084,Joseph Adeyemi-Adeyemi,Dovetail Partners,294000,email is missing
+M. Nash,A05775,Deborah Mercer-Brandt,Granite Harbor Wealth,288000,state and zip code disagree
+M. Nash,A01792,Omar Santos-Mensah,Pinecrest Financial,277000,state code does not exist
+M. Nash,A00025,James Brandt,Silverlaek Wealth,250000,firm name is misspelled
+M. Nash,A05609,Matthew Drummond,Fairmount Advisors,245000,email is missing
+M. Nash,A06915,Anthony Rossi-Santos,Orchard Street Wealth,244000,close date is not a date
+M. Nash,A01509,Joseph Ives,Ironwood Financial,235000,"assets look off by a factor of 1,000"
+M. Nash,A05189,Thomas Brandt-Ivanov,Meridian Oak Partners,233000,phone number is not 10 valid digits
+M. Nash,A03720,Andrew Kessler,Tidewater Partners,229000,stage is not on the list
+M. Nash,A02964,Rosa Wexler-Adeyemi,Cedar Point Capital,227000,phone is missing
+M. Nash,A06553,Rebecca Rourke,Fairmount Advisors,224000,state code does not exist
+M. Nash,A08925,Jennifer Ives,Meridian Oak Partners,224000,state and zip code disagree
+M. Nash,A01731,William Ives,Kingsbridge Wealth,222000,close date is not a date
+M. Nash,A05813,William Haddad,Orchard Street Wealth,216000,zip is missing
+M. Nash,A01784,Wei Drummond,Dovetail Partners,214000,email is not a real address
+M. Nash,A06782,Rebecca Moreau,Tidewater Partners,214000,open deal past its close date
+M. Nash,A01439,Carlos Crane,Alder Ridge Wealth,213000,stage is not on the list
+M. Nash,A03458,Thomas Nguyen,Meridian Oak Partners,211000,phone number is not 10 valid digits
+M. Nash,A01863,Nadia Zeller-Moreau,Silverlake Wealth,203000,email belongs to another firm
+M. Nash,A08645,Michael Adeyemi,Quarry Hill Capital,201000,stage is not on the list
+M. Nash,A04064,Wei Doyle-Moreau,Silverlake Wealth,198000,phone number is not 10 valid digits
+M. Nash,A09526,Carlos Hart,Ironwood Financial,195000,pipeline is negative
+M. Nash,A06253,Patricia Farouk,Northwind Advisory,177000,open deal past its close date
+M. Nash,A07809,Wei Mensah,Pinecrest Financial,177000,stage is not on the list
+M. Nash,A00769,Jennifer Mercer-Eriksen,Meridian Oak Partners,172000,state and zip code disagree
+M. Nash,A07677,Matthew Corwin-Reyes,Highfield Capital,164000,close date is not a date
+M. Nash,A04440,Marco Wexler-Brandt,Pinecrest Financial,155000,"assets look off by a factor of 1,000"
+M. Nash,A02700,Daniel Larsen,Orchard Street Wealth,150000,email belongs to another firm
+M. Nash,A06213,William Dimitrov,Alder Ridge Wealth,148000,open deal with no activity in 6 months
+M. Nash,A09700,Jennifer Ellery,Larkspur Capital,142000,open deal past its close date
+M. Nash,A00109,Andrew Jarrett,Meridian Oak Partners,134000,zip is missing
+M. Nash,A05826,Thomas Eriksen-Weber,Redstone Advisory,127000,open deal past its close date
+M. Nash,A03058,Robert Reyes,Orchar dStreet Wealth,125000,firm name is misspelled
+M. Nash,A01121,Leila Rossi,Juniper Lane Advisors,123000,closes before it was created
+M. Nash,A02602,Margaret Larsen,Fairmount Advisors,120000,pipeline is negative
+M. Nash,A06960,Thomas Drummond-Garcia,Alder Ridge Wealth,119000,"assets look off by a factor of 1,000"
+M. Nash,A05585,Michael Rossi,Eastgate Private Wealth,115000,stage is not on the list
+M. Nash,A06794,Jennifer Rourke,Cedar Point Capital,115000,open deal past its close date
+M. Nash,A00474,Nadia Ashby,Silverlake Wealth,111000,pipeline is negative
+M. Nash,A04201,Kate Prescott,Quarry Hill Capital,110000,same person as A01538
+M. Nash,A07963,Kenji Hart,Northwind Advisory,108000,email is missing
+M. Nash,A09371,Robert Thorne,Fairmount Advisors,107000,email is not a real address
+M. Nash,A08084,Joseph Garrow,Kingsbride Wealth,105000,firm name is misspelled
+M. Nash,A02521,Deborah Nguyen-Santos,Quarry Hill Capital,104000,state and zip code disagree
+M. Nash,A05241,Andrew Ives,Kingsbridge Wealth,104000,same person as A04731
+M. Nash,A04004,Marco Ashby,Cedar Point Capital,103000,same person as A03922
+M. Nash,A07600,Jennifer Chn,Tidewater Partners,100000,same person as A01973
+M. Nash,A01072,Diego Park,Dovetail Partners,96000,state and zip code disagree
+M. Nash,A07828,Thomas Garcia-Larsen,Juniper Lane Advisors,96000,same person as A02047
+M. Nash,A03315,Wei Quill,Cedar Point Capital,78000,open deal past its close date
+M. Nash,A06066,Anthony Santos,Tidewater Partners,74000,state code does not exist
+M. Nash,A08825,Wei Tanaka,Bluewater Advisory,72000,email belongs to another firm
+M. Nash,A00762,Wei Ivanov,Bluewater Advisory,71000,phone number is not 10 valid digits
+M. Nash,A02300,Olga Okafor-Silva,Juniper Lane Advisors,67000,email is not a real address
+M. Nash,A04111,James Hart,Quarry Hill Capital,67000,zip is missing
+M. Nash,A05655,Alexander Larsen,Quarr Hill Capital,61000,firm name is misspelled
+M. Nash,A08009,Diego Crane-Moreau,Juniper Lane Advisors,54000,open deal with no activity in 6 months
+M. Nash,A08777,Diego Rourke,Redstone Advisory,54000,pipeline is negative
+M. Nash,A05003,Robert Barlow-Tanaka,Juniper Lane Advisors,53000,same person as A02444
+M. Nash,A01392,Jennifer Lorne,Ironwood Financial,52000,phone number is not 10 valid digits
+M. Nash,A09392,Patricia Brandt,Silverlake Wealth,52000,same person as A09388
+M. Nash,A02996,Christopher Ivanov,Bluewater Advisory,51000,email is not a real address
+M. Nash,A01888,Margaret Wexler,Redstone Advisory,49000,open deal with no activity in 6 months
+M. Nash,A08430,James Lorne,Bluewater Advisory,48000,same person as A00231
+M. Nash,A02554,Patricia Lorne,Pinecrest Financial,47000,phone number is not 10 valid digits
+M. Nash,A04367,Daniel Weber-Brandt,Larkspur Capital,45000,state code does not exist
+M. Nash,A08069,Elizabeth Santos,Eastgate Private Wealth,33000,same person as A05406
+M. Nash,A00270,Jennifer Mensah,Fairmount Advisors,0,email belongs to another firm
+M. Nash,A00331,Daniel Reyes-Park,Ironwoo dFinancial,0,firm name is misspelled
+M. Nash,A00580,Katherine Novak,Quarry Hill Capital,0,close_date is missing
+M. Nash,A00914,Robert Rourke,Kingsbridge Wealth,0,close_date is missing
+M. Nash,A01279,Robert Nguyen,Orchard Street Wealth,0,state code does not exist
+M. Nash,A01320,Andrew Holt,Pinecrest Financial,0,close_date is missing
+M. Nash,A02520,Jennifer Dimitrov,Kingsbridge Wealth,0,state and zip code disagree
+M. Nash,A02817,Margaret Maddox-Adeyemi,Silverlake Wealth,0,email is not a real address
+M. Nash,A03929,Christopher Ivanov,Larkspur Capital,0,phone number is not 10 valid digits
+M. Nash,A04117,Leila Barlow-Adeyemi,Cedar Point Capital,0,state code does not exist
+M. Nash,A04527,Leila Prescott,Northwind Advisory,0,email is not a real address
+M. Nash,A05626,Benjamin Reyes,Dovetail Partners,0,zip is missing
+M. Nash,A05741,Aisha Larsen,Northwind Advisory,0,email is missing
+M. Nash,A06694,Margaret Brandt,Highfield Capital,0,closes before it was created
+M. Nash,A06881,Diego Novak-Nguyen,Highfield Capital,0,phone is missing
+M. Nash,A07967,Deborah Wexler-Garcia,Cedar Point Capital,0,"assets look off by a factor of 1,000"
+M. Nash,A09459,William Lorne,Fairmount Advisors,0,email belongs to another firm
+M. Nash,A09971,Rebecca Selby-Khan,Alder Ridge Wealth,0,state and zip code disagree
+M. Nash,A00973,Wei Fennwick,Granite Harbor Wealth,0,same person as A00189
+M. Nash,A02386,Margaret Mensah-Farouk,Northwind Advisory,0,same person as A02155
+M. Nash,A03789,Andrew Norcross,Ironwood Financial,0,same person as A02256
+M. Nash,A05269,Sue Garrow,Bluewater Advisory,0,same person as A03128
+M. Nash,A07388,Jennifer Fenwick,Orchard Street Wealth,0,same person as A03648
+M. Nash,A07970,Rebecca Ashby-Okafor,Larkspur Capital,0,same person as A07170
+O. Pryor,A02981,Alexander Reyes-Chen,Orchard Street Wealth,1529000,phone is missing
+O. Pryor,A03794,Victoria Park,Fairmount Advisors,1063000,pipeline is negative
+O. Pryor,A03583,Kenji Dimitrov,Jniper Lane Advisors,863000,firm name is misspelled
+O. Pryor,A00146,Rebecca Garrow,Alder Ridge Wealth,856000,open deal past its close date
+O. Pryor,A06480,Aisha Doyle-Ngguyen,Granite Harbor Wealth,808000,same person as A05403
+O. Pryor,A07834,Patricia Santos,Bluewater Advisory,805000,same person as A01311
+O. Pryor,A00051,Diego Brandt,Pinecrest Financial,747000,state code does not exist
+O. Pryor,A05960,Aisha Mensah,Silverlake Wealth,736000,state code does not exist
+O. Pryor,A09100,Nadia Novak,Larkspur Capital,627000,close_date is missing
+O. Pryor,A05261,Nicholas Thorne-Khan,Juniper Lane Advisors,614000,open deal with no activity in 6 months
+O. Pryor,A08056,Kenji Quill,Alder Ridge Wealth,586000,open deal past its close date
+O. Pryor,A01605,Jennifer Prescott-Nguyen,Meridian Oak Partners,541000,phone is missing
+O. Pryor,A07565,Leila Ivanov,Bluewater Advisory,473000,open deal with no activity in 6 months
+O. Pryor,A05046,Aisha Garcia,Tidewater Partners,458000,same person as A01057
+O. Pryor,A07700,Anthony Dunmore-Novak,Ironwood Financial,428000,same person as A03830
+O. Pryor,A06545,Carlos Tanaka,Larkspur Capital,424000,state code does not exist
+O. Pryor,A01475,Deborah Silva,Pinecrest Financial,419000,open deal with no activity in 6 months
+O. Pryor,A08998,Omar Novak-Ivanov,AlderR idge Wealth,416000,firm name is misspelled
+O. Pryor,A05069,Rosa Adeyemi,Orchard Street Wealth,373000,"assets look off by a factor of 1,000"
+O. Pryor,A08487,Omar Park,Quarry Hill Capital,355000,same person as A05216
+O. Pryor,A04756,Deborah Ellery,Cedar Point Capital,351000,open deal with no activity in 6 months
+O. Pryor,A05223,Aisha Norcross,Bluewater Advisory,349000,open deal past its close date
+O. Pryor,A01923,Alexander Hart,Kingsbridge Wealth,344000,open deal with no activity in 6 months
+O. Pryor,A05397,Andrew Quill,Ironwood Financial,342000,open deal with no activity in 6 months
+O. Pryor,A05814,Benjamin Castillo,Granite Harbor Wealth,337000,email belongs to another firm
+O. Pryor,A07568,Deborah Castillo-Reyes,Bluewater Advisory,325000,same person as A02984
+O. Pryor,A08389,Christopher Patel,Alder Ridge Wealth,319000,close_date is missing
+O. Pryor,A08482,Elizabeth Hart,Eastgate Private Wealth,314000,email is missing
+O. Pryor,A07457,Nadia Vance-Farouk,Pinecrest Financial,307000,phone is missing
+O. Pryor,A08420,Rosa Khan,Fairmount Advisors,306000,closes before it was created
+O. Pryor,A06559,Omar Drummond,Meridian Oak Partners,295000,email belongs to another firm
+O. Pryor,A04066,Deborah,Quarry Hill Capital,291000,last name is missing
+O. Pryor,A05289,James Chen,Redstone Advisory,289000,close date is not a date
+O. Pryor,A02378,Nicholas Ivanov-Silva,Orchard Street Wealth,278000,open deal with no activity in 6 months
+O. Pryor,A00265,Aisha Rossi-Mensah,Larkspur Capital,273000,open deal past its close date
+O. Pryor,A01365,Aisha Larsen,Pinecrest Financial,272000,open deal with no activity in 6 months
+O. Pryor,A04120,Katherine Silva,Orchard Street Wealth,266000,open deal with no activity in 6 months
+O. Pryor,A09202,Jennifer Ashby,Quarry Hill Capital,263000,closes before it was created
+O. Pryor,A05924,Robert Upton-Patel,Redstone Advisory,257000,zip is missing
+O. Pryor,A06678,Omar Doyle-Larsen,Ironwood Financial,255000,open deal past its close date
+O. Pryor,A00984,Leila Thorne,Tidewater Partners,249000,zip is missing
+O. Pryor,A03859,James Selby,Juniper Lane dAvisors,240000,firm name is misspelled
+O. Pryor,A03016,Aisha Nguyen,Alder Ridge Wealth,235000,state and zip code disagree
+O. Pryor,A05996,Kenji Brandt,Fairmount Advisors,234000,phone number is not 10 valid digits
+O. Pryor,A00860,Katherine Jarrett,Cedar Point Capital,227000,closes before it was created
+O. Pryor,A01624,Michael Park,Ironowod Financial,227000,firm name is misspelled
+O. Pryor,A07181,Diego Lorne,Alder Ridge Wealth,224000,state code does not exist
+O. Pryor,A01996,Katherine Park,Fairmount Advisors,221000,phone number is not 10 valid digits
+O. Pryor,A01050,Deborah Castillo,Larkspur Capital,219000,email is missing
+O. Pryor,A08006,Jennifer Oakes,Fairmount Advisors,218000,open deal with no activity in 6 months
+O. Pryor,A06704,Marco Selby,Granite Harbor Wealth,212000,state and zip code disagree
+O. Pryor,A00890,Anthony Kessler,Dovetail Partners,191000,phone is missing
+O. Pryor,A03094,Christopher Farouk,Larkspur Capital,186000,open deal past its close date
+O. Pryor,A07327,Kwame Thorne-Garcia,Highfield Capital,179000,same person as A06440
+O. Pryor,A03014,Aisha Haddad-Dimitrov,Cedar Point Capital,178000,same person as A00759
+O. Pryor,A00279,Joseph,Granite Harbor Wealth,175000,last name is missing
+O. Pryor,A09509,Aisha Selby,Ironwood Financial,169000,email is missing
+O. Pryor,A03225,Carlos Crane,Northwind Advisory,166000,closes before it was created
+O. Pryor,A01549,Margaret Castillo,Bluewater Advisory,158000,open deal past its close date
+O. Pryor,A06518,Deborah Ivanov-Silva,Larkspur Capital,154000,open deal with no activity in 6 months
+O. Pryor,A09485,Anthony Kessler,Fairmount Advisors,152000,same person as A00691
+O. Pryor,A04409,James Santos,Tidewater Partners,145000,zip is missing
+O. Pryor,A05204,Rosa Selby,Alder Ridge Wealth,143000,email is missing
+O. Pryor,A09758,Anthony Farouk,Fairmount Advisors,143000,zip is missing
+O. Pryor,A08613,Elizabeth Park,Redstone Advisory,130000,same person as A08116
+O. Pryor,A09013,Bob Norcross,Redstone Advisory,125000,same person as A00800
+O. Pryor,A00605,William Dunmore-Novak,Ironwood Financial,122000,open deal with no activity in 6 months
+O. Pryor,A00729,Jennifer Castillo,Meridian Oak Partners,121000,state code does not exist
+O. Pryor,A00669,Anthony Mensah,Northwind Advisory,120000,open deal with no activity in 6 months
+O. Pryor,A02177,Michael Norcross,Fairmount Advisors,120000,close date is not a date
+O. Pryor,A04775,Katherine,Juniper Lane Advisors,119000,last name is missing
+O. Pryor,A03402,James Garrow,Alder Ridge Wealth,116000,pipeline is negative
+O. Pryor,A05284,Kwame Rossi,Silverlake Wealth,116000,open deal with no activity in 6 months; open deal past its close date
+O. Pryor,A00219,Thomas Holt,Eastgate Private Wealth,115000,stage is not on the list
+O. Pryor,A05914,Rosa Novak,Northhwind Advisory,109000,firm name is misspelled
+O. Pryor,A06031,Leila Fenwick-Haddad,Juniper Lane Advisors,109000,same person as A00172
+O. Pryor,A08107,Samantha Vance,Northwind Advisory,109000,same person as A03296
+O. Pryor,A07262,Tariq Brandt,Quarry Hill Capital,109000,same person as A06513
+O. Pryor,A05909,Matthew Castillo,Ironwood Financial,106000,close date is not a date
+O. Pryor,A02031,Margaret Ivanov,Pinecrest Financial,101000,state code does not exist
+O. Pryor,A07157,Margaret Quill-Khan,Meridian Oak Partners,101000,close_date is missing
+O. Pryor,A02200,Anthony Khan,Bluewater Advisory,99000,"assets look off by a factor of 1,000"
+O. Pryor,A09953,Becky Thorne,Juniper Lane Advisors,99000,same person as A05695
+O. Pryor,A05678,Carlos Rossi,Redstone Advisory,98000,open deal past its close date
+O. Pryor,A04672,Elizabeth Tanaka-Castillo,Pinecrest Financial,94000,open deal past its close date
+O. Pryor,A06196,Samantha Adeyem-Eriksen,Cedar Point Capital,90000,same person as A01328
+O. Pryor,A02630,Anthony Prescott,Dovetail Parttners,87000,firm name is misspelled
+O. Pryor,A05903,Aisha Selby,Dovetail Partners,85000,pipeline is negative
+O. Pryor,A04793,Carlos Fenwick,Alder Ridge Wealth,80000,open deal with no activity in 6 months
+O. Pryor,A03842,Samantha Garcia-Larsen,Juniper Lane Advisors,79000,state code does not exist
+O. Pryor,A04220,Benjamin Oakes,Silverlake Wealth,77000,close date is not a date
+O. Pryor,A04135,Ingrid Dunmore,Juniper Lane Advisors,75000,open deal with no activity in 6 months
+O. Pryor,A03071,Leila Garcia,Kingsbridge Wealth,70000,email is not a real address
+O. Pryor,A09941,Katherine Vance,Pinecrest Financial,70000,same person as A01825
+O. Pryor,A00950,Daniel Larsen,Quarry Hill Capital,67000,"assets look off by a factor of 1,000"
+O. Pryor,A06279,Omar Larsen,Cedar Point Capital,65000,close date is not a date
+O. Pryor,A07542,Marco Lorne-Adeyemi,Juniper Lane Advisors,63000,state and zip code disagree
+O. Pryor,A03079,Matthew Chen,Northwind Advisory,62000,email belongs to another firm
+O. Pryor,A06707,Aisha Crane-Chen,Granite Harbor Wealth,60000,phone is missing
+O. Pryor,A03982,Deborah Jarrett,Northwind Advisory,60000,same person as A02951
+O. Pryor,A02375,Robert,Bluewater Advisory,51000,last name is missing
+O. Pryor,A05307,Christopher Ives,Tidewater Partners,49000,state code does not exist
+O. Pryor,A04982,Marco Khan-Farouk,Tidewater Partners,48000,same person as A04071
+O. Pryor,A08329,Rosa Corwin,Juniper Lane Addvisors,46000,firm name is misspelled
+O. Pryor,A02039,Ingrid Park,Dovetail Partners,44000,pipeline is negative
+O. Pryor,A07290,Elizabeth Lorne,Ironwood Financial,44000,state and zip code disagree
+O. Pryor,A08367,Kenji Drummond,Pinecrest Financial,43000,open deal past its close date
+O. Pryor,A05131,Anthony Ashby,Juniper Lane Advisors,39000,close date is not a date
+O. Pryor,A02819,James Castillo,Orchard Street Wealth,38000,state code does not exist
+O. Pryor,A01776,William Holt,Northwind Advisory,32000,open deal past its close date
+O. Pryor,A05802,Priya Castilo,Fairmount Advisors,28000,same person as A05378
+O. Pryor,A00358,Patricia Novak-Tanaka,Orchard Street Wealth,0,email is missing
+O. Pryor,A00578,Susan Garcia,Eastgate Private Wealth,0,zip is missing
+O. Pryor,A00744,Ingrid Prescott,Eastgate Private Wealth,0,phone is missing
+O. Pryor,A01959,Benjamin Norcross-Rossi,Northwind Advisory,0,email is not a real address
+O. Pryor,A02281,Victoria Ashby,Pinecrest Financial,0,email is missing
+O. Pryor,A02705,Rosa Rossi,Alder Ridge Wealth,0,email is missing
+O. Pryor,A04125,Alexander Drummond-Weber,Bluewater Advisory,0,phone number is not 10 valid digits
+O. Pryor,A04534,Nicholas Doyle-Okafor,Bluewater Advisory,0,close date is not a date
+O. Pryor,A06655,Tariq Silva-Silva,Meridian Oak Partners,0,state and zip code disagree
+O. Pryor,A08378,Susan Eriksen,Pinecrest Financial,0,state and zip code disagree
+O. Pryor,A08829,Elizabeth Brandt,Larkspur Capital,0,zip is missing
+O. Pryor,A08923,Victoria Tanaka,Fairmount Advisors,0,email is not a real address
+O. Pryor,A09221,Samantha Park-Weber,Orchard Street Wealth,0,close date is not a date
+O. Pryor,A09345,Kenji Ivanov,Granite Harbor Wealth,0,phone is missing
+O. Pryor,A02237,Ingrid Weeber,Juniper Lane Advisors,0,same person as A00181
+O. Pryor,A09089,Michael Dunmore,Alder Ridge Wealth,0,same person as A00764
+O. Pryor,A06089,Wei Merer-Eriksen,Juniper Lane Advisors,0,same person as A01799
+O. Pryor,A03533,Jennifer Nguyen-Adeyemi,Silverlake Wealth,0,same person as A02598
+O. Pryor,A06076,Margaret Thorne-Adeyemi,Cedar Point Capital,0,same person as A02868
+O. Pryor,A05150,Susan Rourke,Juniper Lane Advisors,0,same person as A04814
+O. Pryor,A09847,Christopher Haddad,Quarry Hill Capital,0,same person as A09698
+Q. Ryder,A09479,Olga Selby,Silverlake Wealth,924000,owner has left the company
+Q. Ryder,A00549,Tariq Novak,Kingsbridge Wealth,873000,owner has left the company
+Q. Ryder,A07678,Katherine Farouk,Larkspur Capital,810000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A08845,Elizabeth Park-Rossi,Cedar Point Capital,508000,owner has left the company
+Q. Ryder,A01236,Wei Garrow,Cedar Point Capital,484000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A02350,William Silva,Larkspur Capital,244000,owner has left the company
+Q. Ryder,A01046,Aisha Mercer,Highfield Capital,243000,owner has left the company
+Q. Ryder,A04618,Anthony Moreau,Fairmount Advisors,240000,owner has left the company
+Q. Ryder,A06067,Kwame Yarrow,Fairmount Advisors,240000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A06980,Nadia Barlow,Juniper Lane Advisors,236000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A05047,Patricia Garcia,Cedar Point Capital,218000,owner has left the company
+Q. Ryder,A08202,Ingrid Rossi,Eastgate Private Wealth,198000,owner has left the company
+Q. Ryder,A09552,Priya Thorne-Larsen,Granite Harbor Wealth,193000,owner has left the company
+Q. Ryder,A04435,Anthony Chen,Highfield Capital,164000,owner has left the company
+Q. Ryder,A05898,Jennifer Zeller,Larkspur Capital,147000,owner has left the company
+Q. Ryder,A09811,Daniel Zeller,Granite Harbor Wealth,145000,owner has left the company
+Q. Ryder,A01080,Susan Nguyen,Meridian Oak Partners,140000,owner has left the company
+Q. Ryder,A06939,William Upton-Rossi,Eastgate Private Wealth,140000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A02453,Carlos Mensah,Alder Ridge Wealth,127000,owner has left the company
+Q. Ryder,A00161,Katherine Rossi,Juniper Lane Advisors,120000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A00946,Thomas Ives,Kingsbridge Wealth,109000,owner has left the company
+Q. Ryder,A03903,Andrew Quill,Silverlake Wealth,102000,owner has left the company
+Q. Ryder,A01149,Olga Patel,Ironwood Financial,100000,open deal with no activity in 6 months; owner has left the company
+Q. Ryder,A05547,Wei Nguyen,Eastgate Private Wealth,92000,owner has left the company
+Q. Ryder,A08289,Fatima Corwin-Garcia,Orchard Street Wealth,85000,owner has left the company
+Q. Ryder,A09047,Andrew Quill,Larkspur Capital,64000,owner has left the company
+Q. Ryder,A02412,Elizabeth Reyes,Eastgate Private Wealth,49000,owner has left the company
+Q. Ryder,A04309,Susan Castillo,Eastgate Private Wealth,30000,owner has left the company
+S. Tate,A01570,Marco Rourke,Bluewater Advisory,1422000,open deal with no activity in 6 months; owner has left the company
+S. Tate,A04521,Andrew Castillo,Fairmount Advisors,700000,owner has left the company
+S. Tate,A01477,Patricia Lorne-Moreau,Granite Harbor Wealth,577000,owner has left the company
+S. Tate,A04357,Ingrid Brandt,Larkspur Capital,366000,owner has left the company
+S. Tate,A03764,Nicholas Castillo,Juniper Lane Advisors,365000,owner has left the company
+S. Tate,A07872,Matthew Crane,Bluewater Advisory,327000,owner has left the company
+S. Tate,A07805,Susan Ellery,Tidewater Partners,269000,owner has left the company
+S. Tate,A01757,William Brandt,Northwind Advisory,192000,owner has left the company
+S. Tate,A05242,Robert Jarrett,Quarry Hill Capital,178000,owner has left the company
+S. Tate,A09072,Fatima Upton,Alder Ridge Wealth,133000,owner has left the company
+S. Tate,A05145,Alexander Kessler,Highfield Capital,114000,open deal with no activity in 6 months; owner has left the company
+S. Tate,A09085,Robert Castillo-Adeyemi,Ironwood Financial,70000,open deal with no activity in 6 months; owner has left the company
+S. Tate,A06460,Victoria Okafor,Fairmount Advisors,54000,owner has left the company
+S. Tate,A04816,Susan Okafor,Eastgate Private Wealth,46000,owner has left the company
+TBD,A02745,Wei Quill,Northwind Advisory,194000,owner is missing
+none given,A03971,Omar Nguyen-Eriksen,Cedar Point Capital,40000,owner has left the company
+unknown,A07281,Jennifer Selby,Juniper Lane Advisors,124000,owner is missing
+xxx,A04945,Kwame Oakes-Moreau,Alder Ridge Wealth,288000,owner is missing
+xxx,A09503,Joseph Silva,Fairmount Advisors,0,owner is missing

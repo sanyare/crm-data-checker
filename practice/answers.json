@@ -1,0 +1,7202 @@
+[
+ {
+  "id": "A00002",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A00012",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A00025",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A00041",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A00042",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00051",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A00109",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00123",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A00127",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A00132",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00133",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A03520"
+ },
+ {
+  "id": "A00143",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00144",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00146",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00149",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A00150",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A00161",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A00165",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A00169",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00171",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A00172",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06031"
+ },
+ {
+  "id": "A00185",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08710"
+ },
+ {
+  "id": "A00186",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00188",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04590"
+ },
+ {
+  "id": "A00202",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A00463"
+ },
+ {
+  "id": "A00204",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00211",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00219",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A00240",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A00247",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A00265",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00270",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A00271",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A00273",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00279",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A00286",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00289",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02807"
+ },
+ {
+  "id": "A00296",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08991"
+ },
+ {
+  "id": "A00298",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08163"
+ },
+ {
+  "id": "A00310",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A00317",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A00319",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01581"
+ },
+ {
+  "id": "A00321",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A00331",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A00334",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00336",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A00350",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A00358",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A00378",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02486"
+ },
+ {
+  "id": "A00380",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00383",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A00387",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00408",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06283"
+ },
+ {
+  "id": "A00426",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00427",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A00432",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00455",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A00474",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A00476",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A00485",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A00494",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A00529",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A00531",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00542",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A00546",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00549",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A00556",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A00572",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A05496"
+ },
+ {
+  "id": "A00578",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00580",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00605",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A00607",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A00619",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00631",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06258"
+ },
+ {
+  "id": "A00658",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08515"
+ },
+ {
+  "id": "A00669",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A00678",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A00679",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03473"
+ },
+ {
+  "id": "A00694",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A00726",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A00729",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A00734",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A00744",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00759",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03014"
+ },
+ {
+  "id": "A00762",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A00765",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A04187"
+ },
+ {
+  "id": "A00768",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A00769",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A00788",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A00791",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00798",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00818",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00829",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A00834",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00836",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01224"
+ },
+ {
+  "id": "A00844",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A00851",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00860",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A00867",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A00875",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A00884",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00885",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A00889",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A00890",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00906",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A00911",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00914",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00928",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09010"
+ },
+ {
+  "id": "A00946",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A00950",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A00969",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A00971",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00973",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A00189"
+ },
+ {
+  "id": "A00984",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A00995",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01004",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A01019",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A01022",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01046",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01050",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01072",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A01073",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01080",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01092",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A01093",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A01095",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A01103",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01121",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A01124",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01131",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01149",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01162",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01174",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01175",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01180",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A01202",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A01212",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A01233",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A01236",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01248",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A01250",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01251",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A01257",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01258",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00404"
+ },
+ {
+  "id": "A01260",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A04351"
+ },
+ {
+  "id": "A01277",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A01279",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A01291",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01544"
+ },
+ {
+  "id": "A01294",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A06885"
+ },
+ {
+  "id": "A01315",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06160"
+ },
+ {
+  "id": "A01320",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A01324",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A01331",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A01333",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01344",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01365",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01366",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A01373",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A04212"
+ },
+ {
+  "id": "A01376",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01392",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A01415",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A01417",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08181"
+ },
+ {
+  "id": "A01430",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A01439",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A01458",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01459",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04535"
+ },
+ {
+  "id": "A01475",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01477",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01492",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A01509",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A01510",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A01523",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A01526",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01549",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01565",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01570",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01590",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A01593",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A01604",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A01605",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01622",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01624",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A01630",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01643",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A07108"
+ },
+ {
+  "id": "A01677",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A01679",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05726"
+ },
+ {
+  "id": "A01693",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A01694",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01696",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01703",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A01707",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A01725",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00921"
+ },
+ {
+  "id": "A01726",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A01729",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A04492"
+ },
+ {
+  "id": "A01731",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A01757",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A01766",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A01769",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09075"
+ },
+ {
+  "id": "A01771",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01776",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01777",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01784",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A01786",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01787",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01792",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A01797",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A01806",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A01811",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01812",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A01825",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09941"
+ },
+ {
+  "id": "A01837",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A01851",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01859",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A01863",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A01870",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01875",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A01888",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01896",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02716"
+ },
+ {
+  "id": "A01903",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A01923",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01926",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A01934",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A01945",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A01947",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01959",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A01962",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01975",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A01976",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A01984",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A01988",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A01995",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A01996",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A01999",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02000",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03415"
+ },
+ {
+  "id": "A02006",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A05373"
+ },
+ {
+  "id": "A02021",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02027",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A02029",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02031",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A02039",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A02047",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07828"
+ },
+ {
+  "id": "A02064",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02073",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02076",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02083",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02084",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02091",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02105",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02108",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02112",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02114",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A02130",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A02133",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02138",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02144",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A02152",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02062"
+ },
+ {
+  "id": "A02167",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A02175",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02177",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A02182",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06296"
+ },
+ {
+  "id": "A02197",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02200",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A02201",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02202",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A02204",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A02207",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02212",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02222",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02229",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02236",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A01907"
+ },
+ {
+  "id": "A02237",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A00181"
+ },
+ {
+  "id": "A02247",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02248",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02256",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A03789"
+ },
+ {
+  "id": "A02258",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02264",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A02281",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02295",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02300",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A02307",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A04990"
+ },
+ {
+  "id": "A02318",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A02323",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A09247"
+ },
+ {
+  "id": "A02333",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02337",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02350",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A02361",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02365",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02372",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02375",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A02376",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A02378",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02386",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02155"
+ },
+ {
+  "id": "A02390",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02393",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A03259"
+ },
+ {
+  "id": "A02402",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02412",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A02413",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02427",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02433",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02441",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A02453",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A02462",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A02464",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02466",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06843"
+ },
+ {
+  "id": "A02470",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02478",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02487",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02491",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02492",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05390"
+ },
+ {
+  "id": "A02499",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02516",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A02520",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02521",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02526",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09826"
+ },
+ {
+  "id": "A02533",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A02543",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02544",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A02554",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02562",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A02586",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A02590",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02598",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03533"
+ },
+ {
+  "id": "A02602",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A02606",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02607",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A02608",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A02618",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02623",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A04787"
+ },
+ {
+  "id": "A02626",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A02627",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A02630",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A02681",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A02689",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A02694",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08547"
+ },
+ {
+  "id": "A02700",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02705",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02708",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02736",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A02739",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A09550"
+ },
+ {
+  "id": "A02741",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A02745",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02752",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A02762",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A08197"
+ },
+ {
+  "id": "A02766",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02780",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08755"
+ },
+ {
+  "id": "A02781",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02784",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A02817",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A02819",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A02827",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A02839",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A02841",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02848",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02851",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02860",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02868",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06076"
+ },
+ {
+  "id": "A02872",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02887",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02890",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A02894",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06783"
+ },
+ {
+  "id": "A02909",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A02944",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A02951",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A03982"
+ },
+ {
+  "id": "A02964",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A02967",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A02981",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A02983",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A09294"
+ },
+ {
+  "id": "A02984",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A07568"
+ },
+ {
+  "id": "A02989",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A00374"
+ },
+ {
+  "id": "A02996",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A03016",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A03020",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A08583"
+ },
+ {
+  "id": "A03021",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A03024",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08409"
+ },
+ {
+  "id": "A03030",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A05632"
+ },
+ {
+  "id": "A03040",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03041",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A06108"
+ },
+ {
+  "id": "A03050",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A03058",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A03068",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03071",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A03077",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08779"
+ },
+ {
+  "id": "A03079",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A03091",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A07337"
+ },
+ {
+  "id": "A03094",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03108",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A03109",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A03147",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A03155",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03162",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A03176",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A03195",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01641"
+ },
+ {
+  "id": "A03202",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01645"
+ },
+ {
+  "id": "A03206",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A03214",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A03217",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A01821"
+ },
+ {
+  "id": "A03225",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A03235",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A03240",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01160"
+ },
+ {
+  "id": "A03245",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03257",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03258",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03265",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A04997"
+ },
+ {
+  "id": "A03269",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A07272"
+ },
+ {
+  "id": "A03270",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A04671"
+ },
+ {
+  "id": "A03280",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00583"
+ },
+ {
+  "id": "A03281",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03288",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03296",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08107"
+ },
+ {
+  "id": "A03298",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A03308",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A03312",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A03315",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03331",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A03332",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03363",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A03366",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03369",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06172"
+ },
+ {
+  "id": "A03377",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03402",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A03407",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03409",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03422",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A03437",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03441",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A03443",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A09688"
+ },
+ {
+  "id": "A03445",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A03447",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A04211"
+ },
+ {
+  "id": "A03458",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A03463",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03468",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03488",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A03493",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03508",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03513",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03527",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A03531",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03542",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A03543",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03548",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A02344"
+ },
+ {
+  "id": "A03554",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A03571",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03576",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A03583",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A03612",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A03613",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A03619",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07367"
+ },
+ {
+  "id": "A03621",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03630",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06930"
+ },
+ {
+  "id": "A03648",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A07388"
+ },
+ {
+  "id": "A03649",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A03653",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03661",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A03671",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A03682",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03705",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03720",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A03751",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08915"
+ },
+ {
+  "id": "A03753",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03754",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03758",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03759",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03764",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A03788",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A03794",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A03800",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03801",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A03803",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03828",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02573"
+ },
+ {
+  "id": "A03830",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A07700"
+ },
+ {
+  "id": "A03838",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03842",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A03843",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A00954"
+ },
+ {
+  "id": "A03851",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A03852",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A03859",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A03861",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A03871",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03889",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07053"
+ },
+ {
+  "id": "A03903",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A03908",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A03922",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04004"
+ },
+ {
+  "id": "A03929",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A03968",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A04503"
+ },
+ {
+  "id": "A03971",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A03980",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A03985",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06610"
+ },
+ {
+  "id": "A03989",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A04012",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A04037",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A04061",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A04063",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09078"
+ },
+ {
+  "id": "A04064",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04066",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A04082",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A04084",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A04104",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A04111",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A04112",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02316"
+ },
+ {
+  "id": "A04117",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A04120",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04125",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04126",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05952"
+ },
+ {
+  "id": "A04132",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04135",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04175",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A04200",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04564"
+ },
+ {
+  "id": "A04201",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A01538"
+ },
+ {
+  "id": "A04202",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A02820"
+ },
+ {
+  "id": "A04206",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A04220",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A04226",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A09066"
+ },
+ {
+  "id": "A04234",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A04242",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A07529"
+ },
+ {
+  "id": "A04251",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A04263",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A03285"
+ },
+ {
+  "id": "A04280",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A04284",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A04288",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A04292",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A04299",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A04306",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A04309",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A04315",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04316",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04332",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01351"
+ },
+ {
+  "id": "A04350",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04942"
+ },
+ {
+  "id": "A04357",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A04367",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A04370",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04376",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A04396",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A04401",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03600"
+ },
+ {
+  "id": "A04409",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A04419",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04421",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04435",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A04439",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04440",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A04453",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A04460",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A04467",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04468",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04470",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A04473",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A04478",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07610"
+ },
+ {
+  "id": "A04479",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04487",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A04491",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06898"
+ },
+ {
+  "id": "A04494",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06069"
+ },
+ {
+  "id": "A04499",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08983"
+ },
+ {
+  "id": "A04517",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04521",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A04527",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A04529",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04531",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04534",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A04543",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A04546",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A04567",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A04569",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A04576",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A04578",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04588",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09362"
+ },
+ {
+  "id": "A04591",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01889"
+ },
+ {
+  "id": "A04618",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A04621",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04649",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04665",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04667",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A03185"
+ },
+ {
+  "id": "A04668",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A04672",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A04674",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A03454"
+ },
+ {
+  "id": "A04706",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A04721",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A04728",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A04748",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A04750",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A04755",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04756",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04758",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04762",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02636"
+ },
+ {
+  "id": "A04768",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A05990"
+ },
+ {
+  "id": "A04775",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A04779",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A04793",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A04805",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02687"
+ },
+ {
+  "id": "A04808",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A08946"
+ },
+ {
+  "id": "A04814",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A05150"
+ },
+ {
+  "id": "A04816",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A04820",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A04825",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A04829",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A04852",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A04890",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A04915",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A00069"
+ },
+ {
+  "id": "A04930",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04191"
+ },
+ {
+  "id": "A04936",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A04945",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A04958",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A04961",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06821"
+ },
+ {
+  "id": "A04962",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A04970",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A04974",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09527"
+ },
+ {
+  "id": "A04979",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A09361"
+ },
+ {
+  "id": "A04982",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04071"
+ },
+ {
+  "id": "A04985",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A04991",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05003",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02444"
+ },
+ {
+  "id": "A05011",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A05031",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A05043",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A01808"
+ },
+ {
+  "id": "A05046",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01057"
+ },
+ {
+  "id": "A05047",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A05048",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07213"
+ },
+ {
+  "id": "A05060",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A05061",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05068",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A05069",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05077",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A05081",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05086",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05102",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05114",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A04177"
+ },
+ {
+  "id": "A05123",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A05129",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03242"
+ },
+ {
+  "id": "A05131",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A05145",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A05151",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05157",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05164",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A05172",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A08774"
+ },
+ {
+  "id": "A05182",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05183",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A05189",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A05195",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05199",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A05204",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05223",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05225",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A05228",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A05234",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A05241",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04731"
+ },
+ {
+  "id": "A05242",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A05245",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A05252",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A08501"
+ },
+ {
+  "id": "A05261",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A05269",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A03128"
+ },
+ {
+  "id": "A05284",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05289",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A05295",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A05301",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A05307",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A05320",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00360"
+ },
+ {
+  "id": "A05322",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05329",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05332",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05335",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A05578"
+ },
+ {
+  "id": "A05337",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09816"
+ },
+ {
+  "id": "A05346",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A05363",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01422"
+ },
+ {
+  "id": "A05382",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A05397",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A05406",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A08069"
+ },
+ {
+  "id": "A05410",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05439",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A05458",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05463",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05464",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05465",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05477",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05501",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A07184"
+ },
+ {
+  "id": "A05514",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05515",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05520",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A05526",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A05532",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A05533",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A05538",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05547",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A05550",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A03763"
+ },
+ {
+  "id": "A05558",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05585",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A05589",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A05591",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A05598",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05609",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05613",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08557"
+ },
+ {
+  "id": "A05622",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05625",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05626",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05640",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05649",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A05651",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A05655",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A05678",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05693",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03400"
+ },
+ {
+  "id": "A05694",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A05704",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08132"
+ },
+ {
+  "id": "A05721",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02287"
+ },
+ {
+  "id": "A05727",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A05739",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05741",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05751",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05752",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05775",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A05784",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A05793",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A05802",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A05378"
+ },
+ {
+  "id": "A05813",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05814",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A05826",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A05829",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09614"
+ },
+ {
+  "id": "A05847",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05184"
+ },
+ {
+  "id": "A05854",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A05887",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05888",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A05894",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A05898",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A05903",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A05909",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A05914",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A05924",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A05928",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A05941",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A05947",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05960",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A05979",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A05996",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A05998",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A05999",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A06001",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06014",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06023",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A06036",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A06056",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00974"
+ },
+ {
+  "id": "A06064",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A06066",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A06067",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A06081",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A06089",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01799"
+ },
+ {
+  "id": "A06096",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A06101",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06110",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06121",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A06152",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A02795"
+ },
+ {
+  "id": "A06175",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A03815"
+ },
+ {
+  "id": "A06184",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06196",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01328"
+ },
+ {
+  "id": "A06198",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A07799"
+ },
+ {
+  "id": "A06207",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06209",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A06213",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06253",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06256",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06259",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06279",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A06280",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06882"
+ },
+ {
+  "id": "A06300",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06301",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A06321",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A00966"
+ },
+ {
+  "id": "A06337",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06340",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A06356",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06372",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A06381",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A06390",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A06391",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00983"
+ },
+ {
+  "id": "A06406",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A06415",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06422",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A06430",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06434",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A06455",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A06460",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A06462",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A06464",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A06465",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A06472",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06477",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06480",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A05403"
+ },
+ {
+  "id": "A06491",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06497",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A06501",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A06508",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06513",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07262"
+ },
+ {
+  "id": "A06518",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06533",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06539",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A06540",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06545",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A06550",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06551",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A06553",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A06554",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A06559",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A06568",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A06570",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A06592",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06593",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06596",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A06609",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06644",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05787"
+ },
+ {
+  "id": "A06655",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A06657",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06662",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A06667",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A06671",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A06678",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06694",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A06704",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A06707",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06711",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A06732",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06734",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A06736",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06078"
+ },
+ {
+  "id": "A06741",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06765",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A06772",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A06775",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A06782",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06794",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A06807",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A06828",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06836",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A06842",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07355"
+ },
+ {
+  "id": "A06847",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06852",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04539"
+ },
+ {
+  "id": "A06868",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A06870",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A06881",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06903",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A06905",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A06907",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06915",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A06928",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A09880"
+ },
+ {
+  "id": "A06939",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A06944",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A06949",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09337"
+ },
+ {
+  "id": "A06954",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08047"
+ },
+ {
+  "id": "A06960",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A06976",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08736"
+ },
+ {
+  "id": "A06977",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A06980",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A06987",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A06994",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07021",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07056",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A07057",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05391"
+ },
+ {
+  "id": "A07059",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A07067",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07104",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A03204"
+ },
+ {
+  "id": "A07119",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06437"
+ },
+ {
+  "id": "A07125",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A07146",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A07157",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07162",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A07169",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07170",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07970"
+ },
+ {
+  "id": "A07172",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07179",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A07181",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A07192",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A07206",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09554"
+ },
+ {
+  "id": "A07207",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A07238",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07239",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07243",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07244",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A07267",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A07281",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07282",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A07290",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A07295",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A02815"
+ },
+ {
+  "id": "A07298",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A07301",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A07307",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A07311",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A07317",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07327",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06440"
+ },
+ {
+  "id": "A07343",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A07350",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A00019"
+ },
+ {
+  "id": "A07351",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07375",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A07383",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A04447"
+ },
+ {
+  "id": "A07389",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A07390",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07400",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07420",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A04730"
+ },
+ {
+  "id": "A07425",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A07429",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07431",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A07457",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07472",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A07482",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08908"
+ },
+ {
+  "id": "A07485",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09332"
+ },
+ {
+  "id": "A07492",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A07498",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07503",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07519",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A07528",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07530",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A07531",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07542",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A07557",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A07558",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07565",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07590",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01264"
+ },
+ {
+  "id": "A07600",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01973"
+ },
+ {
+  "id": "A07602",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A07603",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A07613",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07622",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A07639",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A07650",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07656",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A07669",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07672",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A07677",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A07678",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A07688",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07690",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A07695",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A07708",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A07710",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A07728",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A07739",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A07741",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A07748",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A07756",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07760",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A00167"
+ },
+ {
+  "id": "A07767",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05571"
+ },
+ {
+  "id": "A07778",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06630"
+ },
+ {
+  "id": "A07782",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07798",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06834"
+ },
+ {
+  "id": "A07805",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A07809",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A07811",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A07823",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07834",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A01311"
+ },
+ {
+  "id": "A07837",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A05624"
+ },
+ {
+  "id": "A07847",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A07848",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07856",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A07859",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A07869",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07872",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A07874",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A07882",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A07890",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00964"
+ },
+ {
+  "id": "A07892",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A07893",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07913",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A07916",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A02066"
+ },
+ {
+  "id": "A07918",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06246"
+ },
+ {
+  "id": "A07921",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00540"
+ },
+ {
+  "id": "A07925",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A07930",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A07937",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A07951",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A07963",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07967",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A07993",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A07999",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08000",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A08006",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08009",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08024",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02683"
+ },
+ {
+  "id": "A08036",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A08046",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08050",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08769"
+ },
+ {
+  "id": "A08056",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A08084",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08108",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08114",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A08127",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A08131",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A08149",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08172",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08188",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A08202",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A08203",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08081"
+ },
+ {
+  "id": "A08214",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A08228",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09387"
+ },
+ {
+  "id": "A08234",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A08238",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A08242",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08267",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09778"
+ },
+ {
+  "id": "A08274",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A08281",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A02513"
+ },
+ {
+  "id": "A08289",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A08290",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A08297",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08307",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04702"
+ },
+ {
+  "id": "A08317",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08329",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08330",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A08349",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08367",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A08372",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A04785"
+ },
+ {
+  "id": "A08378",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A08382",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A08389",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A08401",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08410",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A09067"
+ },
+ {
+  "id": "A08416",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A08420",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A08430",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00231"
+ },
+ {
+  "id": "A08432",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A08438",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A08462",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02430"
+ },
+ {
+  "id": "A08465",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A08473",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A08482",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08487",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05216"
+ },
+ {
+  "id": "A08488",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A08314"
+ },
+ {
+  "id": "A08490",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08493",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08500",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08507",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A08508",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08512",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A04392"
+ },
+ {
+  "id": "A08514",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A08519",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08520",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A08530",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A08571",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07611"
+ },
+ {
+  "id": "A08588",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A08604",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08611",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A08613",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A08116"
+ },
+ {
+  "id": "A08618",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A08625",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A08643",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A08645",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A08646",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A08497"
+ },
+ {
+  "id": "A08656",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08658",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A08659",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A08663",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08672",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A08675",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A08686",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A08691",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A08707",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A03505"
+ },
+ {
+  "id": "A08711",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08722",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08737",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09400"
+ },
+ {
+  "id": "A08743",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01381"
+ },
+ {
+  "id": "A08756",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A08757",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08777",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A08782",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08788",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A08789",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08793",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A08811",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A08825",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08829",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08845",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A08846",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08883",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08893",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A08903",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A08910",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A08827"
+ },
+ {
+  "id": "A08913",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A08923",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A08925",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A08935",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A07455"
+ },
+ {
+  "id": "A08942",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A08955",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08967",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A08998",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A08999",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A09004",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A09013",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A00800"
+ },
+ {
+  "id": "A09021",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09025",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09040",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A00553"
+ },
+ {
+  "id": "A09041",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A05840"
+ },
+ {
+  "id": "A09047",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A09053",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09055",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A09062",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A09072",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A09083",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09085",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A09089",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00764"
+ },
+ {
+  "id": "A09099",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09100",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09111",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09112",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A00819"
+ },
+ {
+  "id": "A09114",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06457"
+ },
+ {
+  "id": "A09122",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A09143",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09159",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09171",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09175",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A09182",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A09184",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A09202",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A09203",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09204",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A09221",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09230",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A09231",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A09237",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A01005"
+ },
+ {
+  "id": "A09239",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09242",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A09248",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A09279",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09297",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A09298",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09302",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A09310",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09312",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A09319",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09331",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A09345",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A09354",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06579"
+ },
+ {
+  "id": "A09360",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A09366",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A09367",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09368",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A05358"
+ },
+ {
+  "id": "A09371",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09374",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09384",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00756"
+ },
+ {
+  "id": "A09392",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09388"
+ },
+ {
+  "id": "A09399",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A09402",
+  "kind": "completeness",
+  "how": "first name only",
+  "twin": ""
+ },
+ {
+  "id": "A09413",
+  "kind": "timeliness",
+  "how": "refreshed by an import",
+  "twin": ""
+ },
+ {
+  "id": "A09427",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09439",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ },
+ {
+  "id": "A09458",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A09459",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A09478",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A09479",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A09485",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A00691"
+ },
+ {
+  "id": "A09487",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09878"
+ },
+ {
+  "id": "A09503",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A09506",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A09508",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A09509",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09510",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09526",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A09542",
+  "kind": "validity",
+  "how": "bad stage",
+  "twin": ""
+ },
+ {
+  "id": "A09551",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A09552",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A09556",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A09573",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09575",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09406"
+ },
+ {
+  "id": "A09576",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A09578",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09596",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09599",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09626",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09631",
+  "kind": "accuracy",
+  "how": "assets off by 1,000x",
+  "twin": ""
+ },
+ {
+  "id": "A09639",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09645",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A02498"
+ },
+ {
+  "id": "A09650",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09651",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09682",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09686",
+  "kind": "validity",
+  "how": "bad state",
+  "twin": ""
+ },
+ {
+  "id": "A09690",
+  "kind": "accuracy",
+  "how": "closes before it was created",
+  "twin": ""
+ },
+ {
+  "id": "A09698",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A09847"
+ },
+ {
+  "id": "A09700",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A09711",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A09846"
+ },
+ {
+  "id": "A09725",
+  "kind": "completeness",
+  "how": "placeholder",
+  "twin": ""
+ },
+ {
+  "id": "A09740",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A06428"
+ },
+ {
+  "id": "A09751",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A09754",
+  "kind": "timeliness",
+  "how": "close date already passed",
+  "twin": ""
+ },
+ {
+  "id": "A09758",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09780",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09782",
+  "kind": "validity",
+  "how": "bad phone",
+  "twin": ""
+ },
+ {
+  "id": "A09786",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A09807",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09811",
+  "kind": "timeliness",
+  "how": "owner has left",
+  "twin": ""
+ },
+ {
+  "id": "A09817",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A00237"
+ },
+ {
+  "id": "A09830",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A06189"
+ },
+ {
+  "id": "A09831",
+  "kind": "uniqueness",
+  "how": "new firm and phone",
+  "twin": "A09853"
+ },
+ {
+  "id": "A09834",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A09836",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A01552"
+ },
+ {
+  "id": "A09844",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09848",
+  "kind": "timeliness",
+  "how": "no activity in months",
+  "twin": ""
+ },
+ {
+  "id": "A09849",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A09855",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A09861",
+  "kind": "uniqueness",
+  "how": "same email",
+  "twin": "A07194"
+ },
+ {
+  "id": "A09867",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A03213"
+ },
+ {
+  "id": "A09870",
+  "kind": "accuracy",
+  "how": "email from another firm",
+  "twin": ""
+ },
+ {
+  "id": "A09899",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06702"
+ },
+ {
+  "id": "A09900",
+  "kind": "accuracy",
+  "how": "pipeline digit wrong",
+  "twin": ""
+ },
+ {
+  "id": "A09935",
+  "kind": "validity",
+  "how": "negative pipeline",
+  "twin": ""
+ },
+ {
+  "id": "A09945",
+  "kind": "validity",
+  "how": "bad date",
+  "twin": ""
+ },
+ {
+  "id": "A09953",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A05695"
+ },
+ {
+  "id": "A09957",
+  "kind": "uniqueness",
+  "how": "typo in name",
+  "twin": "A06273"
+ },
+ {
+  "id": "A09966",
+  "kind": "completeness",
+  "how": "blank",
+  "twin": ""
+ },
+ {
+  "id": "A09971",
+  "kind": "accuracy",
+  "how": "state and zip disagree",
+  "twin": ""
+ },
+ {
+  "id": "A09975",
+  "kind": "uniqueness",
+  "how": "nickname",
+  "twin": "A03578"
+ },
+ {
+  "id": "A09991",
+  "kind": "validity",
+  "how": "bad email",
+  "twin": ""
+ },
+ {
+  "id": "A09995",
+  "kind": "accuracy",
+  "how": "firm misspelled",
+  "twin": ""
+ }
+]
